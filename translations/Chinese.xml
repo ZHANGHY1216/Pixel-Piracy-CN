@@ -1,0 +1,2183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StringFile>
+  <String Key="AdventureNPC">冒险委托人</String>
+  <String Key="adventurenpc_info">喂，船长！瞧瞧眼下有哪些冒险可接吧。记住，一次只能接一桩。</String>
+  <String Key="REWARD_G">奖励 @valueG</String>
+  <String Key="TREASURE">宝藏</String>
+  <String Key="NEXT_ADVENTURE">下一场冒险</String>
+  <String Key="WOOD BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="WOOD BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="WOOD DECK WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD DECK WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD LADDER_SHIP_TILE_INFO">供船员在各层甲板之间上下通行。</String>
+  <String Key="WOOD LADDER_SHIP_TILE_FUNNY">总比蹦上蹦下强！</String>
+  <String Key="HALF WOOD BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="HALF WOOD BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="LAMP_SHIP_TILE_INFO">纯属装饰。</String>
+  <String Key="LAMP_SHIP_TILE_FUNNY">在木头船里点盏明火。真是天才。</String>
+  <String Key="MAST_SHIP_TILE_INFO">把几节桅杆依次接到顶桅上，就能挂帆。</String>
+  <String Key="MAST_SHIP_TILE_FUNNY">这根木头，又长，又硬，还挺粗。</String>
+  <String Key="BARREL_SHIP_TILE_INFO">劫掠所得金币增加 5%。</String>
+  <String Key="BARREL_SHIP_TILE_FUNNY">劫掠能多捞些金币。</String>
+  <String Key="RUDDER_SHIP_TILE_INFO">用来推动船只航行。</String>
+  <String Key="RUDDER_SHIP_TILE_FUNNY">航速 +5%</String>
+  <String Key="TOP MAST_SHIP_TILE_INFO">船帆可以挂在顶桅上。</String>
+  <String Key="TOP MAST_SHIP_TILE_FUNNY">一身臭汗的水手都爱坐在这上头。</String>
+  <String Key="WOOD WHEEL_SHIP_TILE_INFO">航速提高 10%。</String>
+  <String Key="WOOD WHEEL_SHIP_TILE_FUNNY">航速 +10%</String>
+  <String Key="WOOD TABLE_SHIP_TILE_INFO">桌子。</String>
+  <String Key="WOOD TABLE_SHIP_TILE_FUNNY">风浪一来，要它四平八稳可就难了。</String>
+  <String Key="SPARE SWORDS_SHIP_TILE_INFO">训练用剑。</String>
+  <String Key="SPARE SWORDS_SHIP_TILE_FUNNY">海盗可以用这些剑练身手。</String>
+  <String Key="GOLDEN PLATE_SHIP_TILE_INFO">气派的装饰品。</String>
+  <String Key="GOLDEN PLATE_SHIP_TILE_FUNNY"></String>
+  <String Key="BOMBS_SHIP_TILE_INFO">火炮弹药。</String>
+  <String Key="BOMBS_SHIP_TILE_FUNNY">10 发炮弹</String>
+  <String Key="SAIL_SHIP_TILE_INFO">挂在顶桅上，借风行船。</String>
+  <String Key="SAIL_SHIP_TILE_FUNNY">航速 +10%</String>
+  <String Key="BOWSPRIT BASE_SHIP_TILE_INFO">装在船头。</String>
+  <String Key="BOWSPRIT BASE_SHIP_TILE_FUNNY">偶尔能把大白鲨串起来，顺带烤熟。</String>
+  <String Key="BOWSPRIT MID_SHIP_TILE_INFO">装在船头。</String>
+  <String Key="BOWSPRIT MID_SHIP_TILE_FUNNY">偶尔能把大白鲨串起来，顺带烤熟。</String>
+  <String Key="MEAT_SHIP_TILE_INFO">须由厨师烹制。
+		每份恢复 80% 饱食度。
+		进食耗时 8 秒。</String>
+  <String Key="MEAT_SHIP_TILE_FUNNY">共 8 份食物</String>
+  <String Key="FISH_SHIP_TILE_INFO">须由厨师烹制。
+		每份恢复 40% 饱食度。
+		进食耗时 10 秒。</String>
+  <String Key="FISH_SHIP_TILE_FUNNY">共 2 份食物</String>
+  <String Key="FRUITS_SHIP_TILE_INFO">可直接食用。
+		每份恢复 30% 饱食度。
+		可治愈坏血病。
+		进食耗时 3 秒。</String>
+  <String Key="FRUITS_SHIP_TILE_FUNNY">共 2 份食物</String>
+  <String Key="RUM_SHIP_TILE_INFO">海盗喝口朗姆酒，心情就好了。
+		每份提升 30% 士气。
+		饮用耗时 5 秒。</String>
+  <String Key="RUM_SHIP_TILE_FUNNY">共 2 份饮品</String>
+  <String Key="WATERMELON_SHIP_TILE_INFO">可直接食用。
+		每份恢复 50% 饱食度。
+		可治愈坏血病。
+		进食耗时 10 秒。</String>
+  <String Key="WATERMELON_SHIP_TILE_FUNNY">共 4 份食物</String>
+  <String Key="CARDS_SHIP_TILE_INFO">扑克牌。</String>
+  <String Key="CARDS_SHIP_TILE_FUNNY">玩牌时可恢复士气！</String>
+  <String Key="HANGING SWORDS_SHIP_TILE_INFO">气派的装饰品。</String>
+  <String Key="HANGING SWORDS_SHIP_TILE_FUNNY"></String>
+  <String Key="PICTURE ISLAND_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="PICTURE ISLAND_SHIP_TILE_FUNNY"></String>
+  <String Key="PICTURE BLOOD_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="PICTURE BLOOD_SHIP_TILE_FUNNY"></String>
+  <String Key="PICTURE FRUITS_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="PICTURE FRUITS_SHIP_TILE_FUNNY"></String>
+  <String Key="TRIBAL MASK_SHIP_TILE_INFO">气派的装饰品。</String>
+  <String Key="TRIBAL MASK_SHIP_TILE_FUNNY"></String>
+  <String Key="HANGING RED MAT_SHIP_TILE_INFO">气派的挂毯。</String>
+  <String Key="HANGING RED MAT_SHIP_TILE_FUNNY"></String>
+  <String Key="RAT HOLE_SHIP_TILE_INFO"></String>
+  <String Key="RAT HOLE_SHIP_TILE_FUNNY"></String>
+  <String Key="WOOD CAPTAIN WALL_SHIP_TILE_INFO"></String>
+  <String Key="WOOD CAPTAIN WALL_SHIP_TILE_FUNNY"></String>
+  <String Key="BOWSPRIT END_SHIP_TILE_INFO">装在艏斜桅的最前端！</String>
+  <String Key="BOWSPRIT END_SHIP_TILE_FUNNY">偶尔能把大白鲨串起来，顺带烤熟。</String>
+  <String Key="PAPER AND INK_SHIP_TILE_INFO"></String>
+  <String Key="PAPER AND INK_SHIP_TILE_FUNNY"></String>
+  <String Key="HANGING MAP_SHIP_TILE_INFO"></String>
+  <String Key="HANGING MAP_SHIP_TILE_FUNNY"></String>
+  <String Key="CHEESE_SHIP_TILE_INFO">可直接食用。
+		每份恢复 50% 饱食度。
+		进食耗时 2 秒。</String>
+  <String Key="CHEESE_SHIP_TILE_FUNNY">共 3 份食物</String>
+  <String Key="SOUP POT_SHIP_TILE_INFO">须由厨师烹制。
+		每份恢复 100% 饱食度。
+		进食耗时 20 秒。</String>
+  <String Key="SOUP POT_SHIP_TILE_FUNNY">共 15 份食物</String>
+  <String Key="SACK_SHIP_TILE_INFO"></String>
+  <String Key="SACK_SHIP_TILE_FUNNY"></String>
+  <String Key="HANGING ROPES_SHIP_TILE_INFO">挂绳。</String>
+  <String Key="HANGING ROPES_SHIP_TILE_FUNNY"></String>
+  <String Key="CITRUS_SHIP_TILE_INFO">可直接食用。
+		每份恢复 25% 饱食度。
+		可治愈坏血病。
+		进食耗时 1 秒。
+	</String>
+  <String Key="CITRUS_SHIP_TILE_FUNNY">共 2 份食物</String>
+  <String Key="SOUR KROUT_SHIP_TILE_INFO">须由厨师烹制。
+		每份恢复 75% 饱食度。
+		进食耗时 5 秒。
+	</String>
+  <String Key="SOUR KROUT_SHIP_TILE_FUNNY">共 5 份食物</String>
+  <String Key="SEA BISCUITS_SHIP_TILE_INFO">可直接食用。
+		每份恢复 30% 饱食度。
+		进食耗时 3 秒。
+	</String>
+  <String Key="SEA BISCUITS_SHIP_TILE_FUNNY">共 10 份食物</String>
+  <String Key="CHEST_SHIP_TILE_INFO">气派的装饰品。</String>
+  <String Key="CHEST_SHIP_TILE_FUNNY">气派的装饰品。</String>
+  <String Key="CHEST 2_SHIP_TILE_INFO">气派的装饰品。</String>
+  <String Key="CHEST 2_SHIP_TILE_FUNNY">气派的装饰品。</String>
+  <String Key="PILLOW AND BED_SHIP_TILE_INFO">船员在这里睡觉。</String>
+  <String Key="PILLOW AND BED_SHIP_TILE_FUNNY">海盗睡觉时会恢复生命值，士气也不会下降。</String>
+  <String Key="BASIC CANNON_SHIP_TILE_INFO">基础火炮。</String>
+  <String Key="BASIC CANNON_SHIP_TILE_FUNNY">先把炮弹塞进炮膛，再把它塞进敌人肚子里。</String>
+  <String Key="CANNON WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="CANNON WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="DESTROYED_SHIP_TILE_INFO"></String>
+  <String Key="DESTROYED_SHIP_TILE_FUNNY"></String>
+  <String Key="DECK CANNON WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="DECK CANNON WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="KNIFE AND CUP_SHIP_TILE_INFO"></String>
+  <String Key="KNIFE AND CUP_SHIP_TILE_FUNNY"></String>
+  <String Key="NPC PLACEMENT - enemy_SHIP_TILE_INFO"></String>
+  <String Key="NPC PLACEMENT - enemy_SHIP_TILE_FUNNY"></String>
+  <String Key="NPC PLACEMENT - ally_SHIP_TILE_INFO"></String>
+  <String Key="NPC PLACEMENT - ally_SHIP_TILE_FUNNY"></String>
+  <String Key="SPECIAL PLACEMENT - chest_SHIP_TILE_INFO">海盗拉的屎，得找人清理。</String>
+  <String Key="SPECIAL PLACEMENT - chest_SHIP_TILE_FUNNY">整艘船就是个大茅房。</String>
+  <String Key="CRAP_SHIP_TILE_INFO">海盗拉的屎，得找人清理。</String>
+  <String Key="CRAP_SHIP_TILE_FUNNY">整艘船就是个大茅房。</String>
+  <String Key="SHACKLES_SHIP_TILE_INFO">用来锁住奴隶。</String>
+  <String Key="SHACKLES_SHIP_TILE_FUNNY">战斗中，战士会尝试抓俘虏当奴隶。</String>
+  <String Key="WEB_SHIP_TILE_INFO">蜘蛛栖身的网。</String>
+  <String Key="WEB_SHIP_TILE_FUNNY">看见白花花的蛛网，多半就有蜘蛛。</String>
+  <String Key="FISHING POLE_SHIP_TILE_INFO">渔夫用它钓鱼。</String>
+  <String Key="FISHING POLE_SHIP_TILE_FUNNY">走，钓鱼去！</String>
+  <String Key="BOSS - PLACEMENT_SHIP_TILE_INFO">首领出现的位置。</String>
+  <String Key="BOSS - PLACEMENT_SHIP_TILE_FUNNY">该动手了！</String>
+  <String Key="Meal_SHIP_TILE_INFO">恢复 50% 饱食度。</String>
+  <String Key="Meal_SHIP_TILE_FUNNY">滋味真不错！</String>
+  <String Key="Drink Bottle_SHIP_TILE_INFO">恢复 50% 士气。</String>
+  <String Key="Drink Bottle_SHIP_TILE_FUNNY">滋味真不错！</String>
+  <String Key="GRIND WHEEL_SHIP_TILE_INFO">海盗可以在这里强化近战武器。</String>
+  <String Key="GRIND WHEEL_SHIP_TILE_FUNNY">来，把刀磨快点！</String>
+  <String Key="STASH OF BOOKS_SHIP_TILE_INFO">读书可获得训练点！</String>
+  <String Key="STASH OF BOOKS_SHIP_TILE_FUNNY">海盗也能从书里练出本事，读书就有训练点！</String>
+  <String Key="HAND WEIGHT_SHIP_TILE_INFO">让海盗锻炼力量。</String>
+  <String Key="HAND WEIGHT_SHIP_TILE_FUNNY">海盗举起哑铃锻炼，就能提升力量。</String>
+  <String Key="PLANT_SHIP_TILE_INFO">看着就赏心悦目！</String>
+  <String Key="PLANT_SHIP_TILE_FUNNY">提升船员士气！</String>
+  <String Key="MEDICINE BOTTLE_SHIP_TILE_INFO">可直接饮用。
+		士气提升 100%。
+		恢复 100% 生命值。
+		可治愈坏血病。
+		饮用耗时 1 秒。
+	</String>
+  <String Key="MEDICINE BOTTLE_SHIP_TILE_FUNNY">共 2 份饮品</String>
+  <String Key="SWIVEL GUN_SHIP_TILE_INFO">立即造成伤害。</String>
+  <String Key="SWIVEL GUN_SHIP_TILE_FUNNY">少嚷两声，多轰两炮。</String>
+  <String Key="CHINESE  BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="CHINESE  BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="CHINESE WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="CHINESE WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="DYNASTY HALF WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="DYNASTY HALF WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="DYNASTY HALF BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="DYNASTY HALF BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="ORDER BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="ORDER BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="ORDER HALF BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="ORDER HALF BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="IMPERIAL BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="IMPERIAL BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="IMPERIAL HALF BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="IMPERIAL HALF BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="REPUBLIC BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="REPUBLIC BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="REPUBLIC HALF BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="REPUBLIC HALF BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="ORDER WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="ORDER WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="ORDER DECK WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="ORDER DECK WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="IMPERIAL WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="IMPERIAL WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="IMPERIAL DECK WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="IMPERIAL DECK WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="REPUBLIC WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="REPUBLIC WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="REPUBLIC DECK WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="REPUBLIC DECK WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="RAMEN BOWL_SHIP_TILE_INFO">可直接食用。
+		每份恢复 70% 饱食度。
+		进食耗时 10 秒。</String>
+  <String Key="RAMEN BOWL_SHIP_TILE_FUNNY">共 10 份食物</String>
+  <String Key="CHICKEN NEST_SHIP_TILE_INFO">鸡住在这里。</String>
+  <String Key="CHICKEN NEST_SHIP_TILE_FUNNY">鸡待在窝里就能获得经验！</String>
+  <String Key="G. AB. PAINTING_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="G. AB. PAINTING_SHIP_TILE_FUNNY"></String>
+  <String Key="B. AB. PAINTING_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="B. AB. PAINTING_SHIP_TILE_FUNNY"></String>
+  <String Key="R. AB. PAINTING_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="R. AB. PAINTING_SHIP_TILE_FUNNY"></String>
+  <String Key="BR. AB. PAINTING_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="BR. AB. PAINTING_SHIP_TILE_FUNNY"></String>
+  <String Key="BIRD POOP_SHIP_TILE_INFO">该死的海鸥！说你呢，先生！</String>
+  <String Key="BIRD POOP_SHIP_TILE_FUNNY">又是哪只鸟拉的！</String>
+  <String Key="PIRATE FLAG_SHIP_TILE_INFO">挂上桅杆，让敌人一见就腿软！</String>
+  <String Key="PIRATE FLAG_SHIP_TILE_FUNNY"></String>
+  <String Key="Wood Door Closed_SHIP_TILE_INFO"></String>
+  <String Key="Wood Door Closed_SHIP_TILE_FUNNY"></String>
+  <String Key="Wood Door Open_SHIP_TILE_INFO"></String>
+  <String Key="Wood Door Open_SHIP_TILE_FUNNY"></String>
+  <String Key="Captain Chair_SHIP_TILE_INFO">船长的专座！</String>
+  <String Key="Captain Chair_SHIP_TILE_FUNNY">船长入座时，全员获得的被动经验增加 50%。</String>
+  <String Key="Guard Post_SHIP_TILE_INFO">接舷队员会在这里站岗。</String>
+  <String Key="Guard Post_SHIP_TILE_FUNNY">有人站岗时，士气下降速度减慢 10%。</String>
+  <String Key="Ant Painting_SHIP_TILE_INFO">蚂蚁！ </String>
+  <String Key="Ant Painting_SHIP_TILE_FUNNY">对着这幅画用餐，食物恢复的饱食度增加 50%。</String>
+  <String Key="Telescope_SHIP_TILE_INFO">可供勤务组成员使用。</String>
+  <String Key="Telescope_SHIP_TILE_FUNNY">战斗时，船员的暴击率 +10%。</String>
+  <String Key="WHEAT_SHIP_TILE_INFO">可直接食用。
+		每份恢复 60% 饱食度。
+		进食耗时 3 秒。</String>
+  <String Key="WHEAT_SHIP_TILE_FUNNY">共 5 份食物</String>
+  <String Key="KIWI_SHIP_TILE_INFO">可直接食用。
+		每份恢复 40% 饱食度。
+		可治愈坏血病。
+		进食耗时 1 秒。</String>
+  <String Key="KIWI_SHIP_TILE_FUNNY">共 2 份食物</String>
+  <String Key="Toys_SHIP_TILE_INFO">船员可以拿来玩！</String>
+  <String Key="Toys_SHIP_TILE_FUNNY">玩玩具的船员升级时额外获得 1 点训练点。</String>
+  <String Key="CAPTAINS ALE_SHIP_TILE_INFO">海盗喝口麦酒，心情就好了。
+		每份提升 100% 士气。
+		饮用耗时 5 秒。
+	</String>
+  <String Key="CAPTAINS ALE_SHIP_TILE_FUNNY">共 10 份饮品</String>
+  <String Key="RABBIT MILK_SHIP_TILE_INFO">海盗也喝奶，身子骨才硬朗。
+		每份提升 20% 士气。
+		每份恢复 20% 生命值。
+		饮用耗时 2 秒。</String>
+  <String Key="RABBIT MILK_SHIP_TILE_FUNNY">共 5 份饮品</String>
+  <String Key="Horke Painting_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="Horke Painting_SHIP_TILE_FUNNY"></String>
+  <String Key="Cheese Painting_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="Cheese Painting_SHIP_TILE_FUNNY"></String>
+  <String Key="Cabbage God Painting_SHIP_TILE_INFO">气派的装饰画。</String>
+  <String Key="Cabbage God Painting_SHIP_TILE_FUNNY"></String>
+  <String Key="Head Statue_SHIP_TILE_INFO">气派的装饰雕像。</String>
+  <String Key="Head Statue_SHIP_TILE_FUNNY"></String>
+  <String Key="Toilet Paper_SHIP_TILE_INFO">卫生纸</String>
+  <String Key="Toilet Paper_SHIP_TILE_FUNNY">共 3 叠，有纸擦屁股就不会掉士气。</String>
+  <String Key="WOOD WALL 2_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD WALL 2_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD WALL 3_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD WALL 3_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD DECK WALL 2_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD DECK WALL 2_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD DECK WALL 3_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD DECK WALL 3_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="HANGING BLUE MAT_SHIP_TILE_INFO">气派的挂毯。</String>
+  <String Key="HANGING BLUE MAT_SHIP_TILE_FUNNY"></String>
+  <String Key="Toilet Bowl_SHIP_TILE_INFO">船员在这里上厕所。</String>
+  <String Key="Toilet Bowl_SHIP_TILE_FUNNY">能装下 5 坨屎。</String>
+  <String Key="Box of Salt_SHIP_TILE_INFO">自动用库存里的食物补充船上的口粮。</String>
+  <String Key="Box of Salt_SHIP_TILE_FUNNY"></String>
+  <String Key="Gold Toilet Bowl_SHIP_TILE_INFO">船员在这里上厕所。</String>
+  <String Key="Gold Toilet Bowl_SHIP_TILE_FUNNY">能装下 10 坨屎，上厕所也不会掉士气。</String>
+  <String Key="Cow Bucket_SHIP_TILE_INFO">奶牛产的奶会装进这里。</String>
+  <String Key="Cow Bucket_SHIP_TILE_FUNNY">可装 2 份牛奶</String>
+  <String Key="WOOD WALL YEL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD WALL YEL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD DECK WALL YEL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD DECK WALL YEL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD WALL RED_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD WALL RED_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD DECK WALL RED_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD DECK WALL RED_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD WALL GRE_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD WALL GRE_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD DECK WALL GRE_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD DECK WALL GRE_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD WALL BLU_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD WALL BLU_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="WOOD DECK WALL BLU_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="WOOD DECK WALL BLU_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="PLANKTON BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="PLANKTON BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="PLANKTON WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="PLANKTON WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="PLANKTON HALF WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="PLANKTON HALF WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="PLANKTON HALF BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="PLANKTON HALF BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="PLANKTON DECK WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="PLANKTON DECK WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="PLANKTON WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="PLANKTON WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="SHRIMP BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="SHRIMP BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="SHRIMP HALF WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="SHRIMP HALF WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="SHRIMP WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="SHRIMP WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="SHRIMP HALF BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="SHRIMP HALF BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="SHRIMP DECK WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="SHRIMP DECK WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="SHRIMP WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="SHRIMP WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="CRAP BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="CRAP BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="CRAP HALF WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="CRAP HALF WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="CRAP WALL_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="CRAP WALL_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="CRAP HALF BLOCK_SHIP_TILE_INFO">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="CRAP HALF BLOCK_SHIP_TILE_FUNNY">拿来造船壳的。怎么，还指望它有别的本事？</String>
+  <String Key="CRAP DECK WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="CRAP DECK WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="CRAP WINDOW_SHIP_TILE_INFO">用作船上的背景墙。</String>
+  <String Key="CRAP WINDOW_SHIP_TILE_FUNNY">少了这几块板子，船可就不像样了。</String>
+  <String Key="World Map_SHIP_TILE_INFO">点击打开世界地图</String>
+  <String Key="World Map_SHIP_TILE_FUNNY">出海可少不了这个。</String>
+  <String Key="Crew Roster_SHIP_TILE_INFO">点击打开船员名册</String>
+  <String Key="Crew Roster_SHIP_TILE_FUNNY">出海可少不了这个。</String>
+  <String Key="Ship Builder_SHIP_TILE_INFO">点击打开造船界面</String>
+  <String Key="Ship Builder_SHIP_TILE_FUNNY">出海可少不了这个。</String>
+  <String Key="Cannon Command_SHIP_TILE_INFO">点击下达舰炮指令</String>
+  <String Key="Cannon Command_SHIP_TILE_FUNNY">出海可少不了这个。</String>
+  <String Key="Mayor">特别服务</String>
+  <String Key="Ships">船只</String>
+  <String Key="GUNNER_GROUP">炮手组</String>
+  <String Key="GUNNER_GROUP_INFO">炮手操纵舰炮，尽量与敌人拉开距离，从远处打击敌人。</String>
+  <String Key="BOARDER_GROUP">接舷队</String>
+  <String Key="BOARDER_GROUP_INFO">接舷队负责冲锋陷阵，一切脏活累活都归这帮海盗。</String>
+  <String Key="SHIPCREW_GROUP">勤务组</String>
+  <String Key="SHIPCREW_GROUP_INFO">勤务组负责做饭、打扫和船只维护。</String>
+  <String Key="TRAINING_GROUP">训练组</String>
+  <String Key="TRAINING_GROUP_INFO">航行期间，训练组的海盗会专心锻炼本领。</String>
+  <String Key="CUSTOM1_GROUP">自定义组</String>
+  <String Key="CUSTOM1_GROUP_INFO">这组的差事由你安排。</String>
+  <String Key="CUSTOM2_GROUP">宠物组</String>
+  <String Key="CUSTOM2_GROUP_INFO">你的宠物都在这一组。</String>
+  <String Key="CAMP">营地</String>
+  <String Key="CAMP_CAPTAIN">船长</String>
+  <String Key="CAMP_CLEAR">已攻克营地数</String>
+  <String Key="RabiesMan">狂犬病人</String>
+  <String Key="rabiesman_info">嘿！
+
+		大多数狗都挺招人喜欢，可有些会咬人，还会传狂犬病。都说这病没救，那是骗人的。听说有个镇子上住着位女巫，她手里有药，去找她吧。
+	</String>
+  <String Key="RockBoy">枪童</String>
+  <String Key="TasharenPirate">塔沙伦海盗</String>
+  <String Key="FORGET_SKILL">确定要忘掉这项技能吗？</String>
+  <String Key="SEA">海域</String>
+  <String Key="FRIENDLY">中立</String>
+  <String Key="PIRATE">海盗</String>
+  <String Key="COLONIAL">殖民地</String>
+  <String Key="IMPERIAL">帝国军</String>
+  <String Key="EMPIRE">帝国</String>
+  <String Key="VIKING">维京</String>
+  <String Key="DYNASTY">王朝</String>
+  <String Key="SUNLAND">烈日之地</String>
+  <String Key="EVENT">事件</String>
+  <String Key="WitchHut">女巫小屋</String>
+  <String Key="Church">教堂</String>
+  <String Key="Adoption">领养所</String>
+  <String Key="TicketsInfo">你手头有 @tickets 张票券，总值 @value 金币。</String>
+  <String Key="MONSTER_CHANCE">怪物出现概率 @value%</String>
+  <String Key="SUICIDE_ISLAND">自尽岛</String>
+  <String Key="MASS_SUICIDE">举行集体自尽仪式</String>
+  <String Key="HELL_STAGE">地狱第 @value 关……</String>
+  <String Key="HELL_STAGE_TIMER">准备迎战（@value）……</String>
+  <String Key="SuicideMan_info_done">嗯？
+
+		哟，你好啊！我就在岛上散散心。海盗，找我有事？
+
+		记得对谁都客气点。</String>
+  <String Key="SickMan">病人</String>
+  <String Key="GreaterFool">大冤种</String>
+  <String Key="KingsMissionary">海盗王的传教士</String>
+  <String Key="PAY FEE">缴费</String>
+  <String Key="CONTRIBUTE">捐助</String>
+  <String Key="PAY_DOCKING_FEE_WARNING">请缴纳靠港费！</String>
+  <String Key="DOCKING_FEE">靠港费</String>
+  <String Key="LOADING">载入中</String>
+  <String Key="DLC_01">还想多了解一点《像素海盗》的世界吗？</String>
+  <String Key="DLC_02">来看看《像素海盗：虾族传承》吧！这部扩展内容用画面和旁白，讲述海盗世界背后的故事。</String>
+  <String Key="Steam Page">Steam 商店页面</String>
+  <String Key="Start DLC">播放扩展内容</String>
+  <String Key="ShrimpSay">圣虾之母发怒了！</String>
+  <String Key="PlanktonSay">浮游生物！</String>
+  <String Key="CrapGolemSay">我爱便便！</String>
+  <String Key="AdopSay">来领养个孩子吧！</String>
+  <String Key="babySay">爸爸！</String>
+  <String Key="ISLANDBANDIT">岛上强盗</String>
+  <String Key="HobokenPirate">霍博肯海盗</String>
+  <String Key="DockMaster">港务长</String>
+  <String Key="Debtor">讨债人</String>
+  <String Key="SuicideMan_info_arsenic">举行集体自尽仪式需要 @value 份砒霜。
+	</String>
+  <String Key="SuicideMan_info">海盗，你来对地方了。那头我亲自去过。人死之后，灵魂都往那儿去。那地方好得很，去过一趟，浑身都有了劲。这座岛尤其古怪。你若是在这儿寻死，阳寿里还有未了的事，彼岸那位就会再给你一次机会。可要是你一生碌碌无名，他一口就会吞了你的魂。
+
+		我手里没砒霜，可我还真想再见他一面。你去弄些来，给你那帮船员，也给我留一份。到时候我来主持仪式，咱们一起走。
+
+	</String>
+  <String Key="SickMan_info">离我远点！我有病！我一个人站在这儿，就想把这场病熬过去。大概是流感，也可能是狂犬病？我哪知道！总之离我远点！
+	</String>
+  <String Key="Rumour_info">我知道的可太多了。倒是有件事可以告诉你，可你确定自己真想听？我知道的这些事，听了可要惹祸。让我想想……
+	</String>
+  <String Key="Rumour_nope_info">没有！我什么都不知道。
+	</String>
+  <String Key="Rumour_suicide_info">有！我想起来了。海上有座自尽岛，听说只要你打败过至少一名传奇海盗，再去岛上举行集体自尽仪式，就能下地狱。
+	</String>
+  <String Key="GreaterFool_info">嘿！
+
+		想发大财吗？我手里有些票券，往后肯定值大钱。要不要买几张？
+	</String>
+  <String Key="Adoption_info">嘿！
+		好多孩子都没了爹娘。海盗活不长，就算活着，多半也算不上什么好父母。说不定你会不一样呢？门后有不少娃娃，就等着有人给他们一个家。
+
+		交了领养费，就可以抱一个孩子回家。
+
+		*按规定声明：本领养所为非营利机构。
+
+	</String>
+  <String Key="Church_info">我们信赖教会，信奉圣母！你也信吗？你相信我们终能得享救赎与安宁吗？教会正募集善款。好心人，可愿奉献一点？
+
+		*缴纳祈祷费后，教宗会为全体船员祈福，让他们统统便秘。一次祈福可维持 6 段海图航程，多次祈福的效果可以叠加。
+
+		一路平安，甲板常净！
+	</String>
+  <String Key="DockMaster_info">哟，伙计！
+
+		想上岛或是改装船只，就先交靠港费。船有多大，费就收多少。要是赖账，我们可会派人上门讨债，把你的家当抵了去。
+
+		这笔钱算上了本次靠港费，也包括你先前靠港时欠下的账。
+	</String>
+  <String Key="KingsMissionary_info">喂，伙计！
+
+		海盗王正在为大家奋战！给咱们敬爱的海盗王送点朗姆酒吧，为海上的太平出一份力！
+
+		每天往海里放漂的朗姆酒，数都数不清。一旦断了酒，怪物就要从海里冒出来了。
+	</String>
+  <String Key="KingsMissionary_info_disclaimer">*点击“捐助”会打开外部网站。
+	</String>
+  <String Key="PAY_DOCK_FEE_FIRST">请先缴纳靠港费……</String>
+  <String Key="EASY_DIFICULTY_NAME">水手模式</String>
+  <String Key="NORMAL_DIFICULTY_NAME">船长模式</String>
+  <String Key="HARD_DIFICULTY_NAME">传奇模式</String>
+  <String Key="EASY_DIFICULTY">简单难度</String>
+  <String Key="NORMAL_DIFICULTY">普通难度</String>
+  <String Key="HARD_DIFICULTY">困难难度</String>
+  <String Key="EASY_DIFICULTY_DESCRIPTION">我头一回玩《像素海盗》。</String>
+  <String Key="NORMAL_DIFICULTY_DESCRIPTION">出海劫掠，我也算是老手。</String>
+  <String Key="HARD_DIFICULTY_DESCRIPTION">哈！老子就是吃海盗这碗饭的！</String>
+  <String Key="baby_pirate_bio">我只是个普通的海盗宝宝。亲生爹娘不知去了哪儿，我还老有种奇怪的感觉：上辈子，我可能是只虾。</String>
+  <String Key="HP_REGEN">生命回复</String>
+  <String Key="BONUS_DAMAGE">额外伤害</String>
+  <String Key="BONUS_RANGED_DAMAGE">额外远程伤害</String>
+  <String Key="ARMOR">护甲</String>
+  <String Key="PASSIVE_XP">被动经验</String>
+  <String Key="HIT_CHANCE">命中率</String>
+  <String Key="DODGE_CHANCE">闪避率</String>
+  <String Key="CRITICAL_CHANCE">暴击率</String>
+  <String Key="AMOUNT">数量</String>
+  <String Key="POOPS">粪便</String>
+  <String Key="STACKS">层数</String>
+  <String Key="MILK">牛奶</String>
+  <String Key="DESTROYED_HULL">损毁的船壳</String>
+  <String Key="AMMO">弹药</String>
+  <String Key="NEEDS_PREPARATION">须先烹制</String>
+  <String Key="READY_TO_CONSUME">可直接食用</String>
+  <String Key="PassiveItemNames133">牛奶</String>
+  <String Key="PassiveItemNames134">牛尾</String>
+  <String Key="PassiveItemNames135">绿水晶</String>
+  <String Key="PassiveItemNames136">流感药</String>
+  <String Key="PassiveItemNames137">婴儿奶嘴</String>
+  <String Key="PassiveItemNames138">驱虫药</String>
+  <String Key="PassiveItemNames139">砒霜药水</String>
+  <String Key="PassiveItemDescriptions133">恢复 30% 饱食度。</String>
+  <String Key="PassiveItemDescriptions134">食用后获得 500 点经验。</String>
+  <String Key="PassiveItemDescriptions135">一块会发光的水晶。</String>
+  <String Key="PassiveItemDescriptions136">可治愈流感。</String>
+  <String Key="PassiveItemDescriptions137">给小宝宝含的奶嘴！</String>
+  <String Key="PassiveItemDescriptions138">清除海盗体内的所有寄生虫！</String>
+  <String Key="PassiveItemDescriptions139">海盗喝下后就会丧命！</String>
+  <String Key="SE_NOTARGET">找不到目标！</String>
+  <String Key="SE_BABYOIL">婴儿油</String>
+  <String Key="SE_BABYOIL_DESCRIPTION">接下来 {0} 次攻击的暴击率为 100%。</String>
+  <String Key="SE_WET">湿透</String>
+  <String Key="SE_WET_DESCRIPTION">浑身湿透，难受得很。士气消耗速度加快 25%！</String>
+  <String Key="SE_STUN">眩晕</String>
+  <String Key="SE_STUN_DESCRIPTION">眩晕 {0} 秒，无法移动或攻击，闪避率降至 0。</String>
+  <String Key="SE_BLEED">流血</String>
+  <String Key="SE_BLEED_DESCRIPTION">每秒受到 {0} 点流血伤害，持续 {1} 秒。</String>
+  <String Key="SE_BURN">灼烧</String>
+  <String Key="SE_BURN_DESCRIPTION">每秒受到 {0} 点灼烧伤害，持续 {1} 秒。</String>
+  <String Key="SE_FLU">流感</String>
+  <String Key="SE_FLU_DESCRIPTION">我病了，快给我点感冒药！</String>
+  <String Key="SE_SCURVY">坏血病</String>
+  <String Key="SE_SCURVY_DESCRIPTION_1">好想吃点新鲜的瓜果蔬菜。</String>
+  <String Key="SE_SCURVY_DESCRIPTION_2">浑身乏力，提不起精神。</String>
+  <String Key="SE_SCURVY_DESCRIPTION_3">身上起了怪疹子，哪儿都不舒服。</String>
+  <String Key="SE_SCURVY_DESCRIPTION_4">牙齿有点松，嘴里又干又疼。心烦得很，好像还有点发烧。</String>
+  <String Key="SE_SCURVY_DESCRIPTION_5">高烧不退，喘不上气，皮肤也发黄了。这家伙快撑不住了！</String>
+  <String Key="SE_SCURVY_DESCRIPTION_6">{0}{0}吃点富含[5667FF]维生素[-]的食物就能康复。坏血病拖着不治会要命！</String>
+  <String Key="SE_POISON">中毒</String>
+  <String Key="SE_POISON_DESCRIPTION">每秒受到 {0} 点毒素伤害，持续 {1} 秒。最多叠加 {2} 层。</String>
+  <String Key="SE_RABBIES">狂犬病</String>
+  <String Key="SE_RABBIES_DESCRIPTION">我得了狂犬病，挨打更疼了！</String>
+  <String Key="SE_DIARRHEA">腹泻</String>
+  <String Key="SE_DIARRHEA_DESCRIPTION">闹肚子了！拉得更勤，饱食度也掉得更快。</String>
+  <String Key="SE_SEABLESSING">海之祝福</String>
+  <String Key="SE_SEABLESSING_DESCRIPTION">船歌祝福：全属性 +2，持续 {0} 秒。</String>
+  <String Key="SE_ROUNDWORM">蛔虫</String>
+  <String Key="SE_ROUNDWORM_DESCRIPTION">我拉的屎有 50% 的几率钻出蛔虫。</String>
+  <String Key="SE_CONSTIPATION">便秘</String>
+  <String Key="SE_CONSTIPATION_DESCRIPTION">我便秘了，拉不出来。</String>
+  <String Key="SE_HEALINGOVTIME">持续治疗</String>
+  <String Key="SE_HEALINGOVTIME_DESCRIPTION">在 {2} 秒内分 {1} 次恢复生命值，总计恢复 {0}%。</String>
+  <String Key="SE_DRUNK">醉酒</String>
+  <String Key="SE_DRUNK_DESCRIPTION1">脸有点烫，嘿嘿！</String>
+  <String Key="SE_DRUNK_DESCRIPTION2">浑身暖洋洋的，看谁都想聊两句。</String>
+  <String Key="SE_DRUNK_DESCRIPTION3">脚底下晃悠，手脚也不听使唤了。</String>
+  <String Key="SE_DRUNK_DESCRIPTION4">他娘的，我那帮伙计哪儿去了？！</String>
+  <String Key="SE_DRUNK_DESCRIPTION5">……你个屁股蛋子！我、我可是根草！你小子个没信仰的……嗝！</String>
+  <String Key="SE_DRUNK_DESCRIPTION6">这家伙喝高了！</String>
+  <String Key="DLC">扩展内容</String>
+  <String Key="NEWS">新闻</String>
+  <String Key="MainMenu001">新游戏</String>
+  <String Key="MainMenu002">读取存档</String>
+  <String Key="MainMenu003">额外内容</String>
+  <String Key="MainMenu004">设置</String>
+  <String Key="MainMenu005">制作人员</String>
+  <String Key="MainMenu006">退出</String>
+  <String Key="MainMenu007">打开存档文件夹</String>
+  <String Key="MainMenu008">泛光</String>
+  <String Key="MainMenu009">音乐</String>
+  <String Key="MainMenu010">音效</String>
+  <String Key="MainMenu011">景深</String>
+  <String Key="MainMenu012">语言</String>
+  <String Key="MainMenu013">垂直同步</String>
+  <String Key="MainMenu014">自动保存</String>
+  <String Key="MainMenu015">暗角</String>
+  <String Key="MainMenu016">动态模糊</String>
+  <String Key="MainMenu017">跳过片头</String>
+  <String Key="MainMenu018">语音</String>
+  <String Key="MainMenu019">返回</String>
+  <String Key="MainMenu020">与开发者聊天</String>
+  <String Key="MainMenu021">查看或报告问题</String>
+  <String Key="MainMenu022">未找到外部资源文件</String>
+  <String Key="MainMenu023">已加载外部资源文件：{0}</String>
+  <String Key="MainMenu024">复制文本到剪贴板</String>
+  <String Key="MainMenu025">更新日志</String>
+  <String Key="MainMenuFunny01">哟嗬，伙计！</String>
+  <String Key="MainMenuFunny02">你总不会去下载一艘海盗船吧？</String>
+  <String Key="MainMenuFunny03">一等一的海盗模拟器</String>
+  <String Key="MainMenuFunny04">想干啥就干啥，海盗天生就自由！</String>
+  <String Key="MainMenuFunny05">调好帆，四海任咱闯！</String>
+  <String Key="MainMenuFunny06">隆重更新：长胡子兔的数量足足增加了 0%！</String>
+  <String Key="MainMenuFunny07">可能含有微量巫毒成分</String>
+  <String Key="MainMenuFunny08">宿醉了？喝这个可不管用！</String>
+  <String Key="MainMenuFunny09">维塔利，生日快乐！</String>
+  <String Key="MainMenuFunny10">海盗也有感情！</String>
+  <String Key="MainMenuFunny11">100% 不用徒手撸树！</String>
+  <String Key="MainMenuFunny12">哟嗬，{0}！</String>
+  <String Key="MainMenu026">船长</String>
+  <String Key="MainMenu027">世界</String>
+  <String Key="MainMenu028">战役模式</String>
+  <String Key="MainMenu029">竞技场模式</String>
+  <String Key="MainMenu030">开始游戏</String>
+  <String Key="MainMenu031">版本</String>
+  <String Key="MainMenu032">{0}的世界</String>
+  <String Key="MainMenu033">天</String>
+  <String Key="MainMenu034">存档读取失败</String>
+  <String Key="MainMenu035">旧版存档，读取后将转换格式</String>
+  <String Key="MainMenu036">岛屿数据无法迁移</String>
+  <String Key="MainMenu037">空存档位</String>
+  <String Key="MainMenu038">存档位 {0}</String>
+  <String Key="StartGameQuestions001">你觉得{0}这地方怎么样？</String>
+  <String Key="StartGameQuestions002">糟透了。海盗横行，怪物出没，日子没一天好过。</String>
+  <String Key="StartGameQuestions003">怪物</String>
+  <String Key="StartGameQuestions004">有意思！这片土地上，什么稀奇古怪的家伙都碰得到。</String>
+  <String Key="StartGameQuestions005">奇闻</String>
+  <String Key="StartGameQuestions006">不太平。到处暗藏凶险，麻烦一桩接一桩。</String>
+  <String Key="StartGameQuestions007">风波</String>
+  <String Key="StartGameQuestions008">这片土地最近出了什么大事？</String>
+  <String Key="StartGameQuestions009">一场大战让人们反目成仇。</String>
+  <String Key="StartGameQuestions010">海上更容易遭遇其他船只</String>
+  <String Key="StartGameQuestions011">一场瘟疫夺走了许多无辜者的性命。</String>
+  <String Key="StartGameQuestions012">瘟疫</String>
+  <String Key="StartGameQuestions013">一颗罕见的彗星划过天际，带来了不祥之兆。</String>
+  <String Key="StartGameQuestions014">黑夜漫长而凶险</String>
+  <String Key="StartGameQuestions015">你记忆中的父亲是个怎样的人？</String>
+  <String Key="StartGameQuestions016">他是位勇敢的船长，名叫戴维‧菲尔普斯。</String>
+  <String Key="StartGameQuestions018">他是个好吃懒做的酒鬼，人称“屁王霍克”。</String>
+  <String Key="StartGameQuestions019">开局多一名海盗</String>
+  <String Key="StartGameQuestions020">他是个胆小的水手，名叫鲍里斯。</String>
+  <String Key="StartGameQuestions021">+20 金币</String>
+  <String Key="StartGameQuestions022">士气与饱食度设置</String>
+  <String Key="StartGameQuestions023">困难</String>
+  <String Key="StartGameQuestions024">士气与饱食度消耗</String>
+  <String Key="StartGameQuestions025">新手推荐</String>
+  <String Key="StartGameQuestions026">普通</String>
+  <String Key="StartGameQuestions027">简单</String>
+  <String Key="StartGameQuestions028">击退设置</String>
+  <String Key="StartGameQuestions029">击退</String>
+  <String Key="StartGameQuestions030">你的性别是？</String>
+  <String Key="StartGameQuestions031">男</String>
+  <String Key="StartGameQuestions032">女</String>
+  <String Key="StartGameQuestions033">就这副模样了？</String>
+  <String Key="StartGameQuestions034">确认</String>
+  <String Key="StartGameQuestions035">更改外观</String>
+  <String Key="StartGameQuestions036">你的任务是顶住一波又一波的进攻，坚持得越久越好！</String>
+  <String Key="StartGameQuestions037">你的任务是击败四大传奇海盗！</String>
+  <String Key="StartGameQuestions038">到那时，你才有资格自称海盗王！</String>
+  <String Key="StartGameQuestions039">启航</String>
+  <String Key="StartGameLookEditor001">点击要调整的部位：</String>
+  <String Key="StartGameLookEditor002">颜色</String>
+  <String Key="StartGameLookEditor003">脸型</String>
+  <String Key="StartGameLookEditor004">发型</String>
+  <String Key="StartGameLookEditor005">衬衫</String>
+  <String Key="StartGameLookEditor006">外套</String>
+  <String Key="StartGameLookEditor007">饰品</String>
+  <String Key="StartGameMapGenerate001">正在生成世界地图</String>
+  <String Key="StartGameMapGenerate002">地点</String>
+  <String Key="StartGameMapGenerate003">遭遇</String>
+  <String Key="InGameUI001">船体耐久</String>
+  <String Key="InGameUI002">生命值</String>
+  <String Key="InGameUI003">饱食度</String>
+  <String Key="InGameUI004">士气</String>
+  <String Key="InGameUI005">级</String>
+  <String Key="InGameUI006">接舷队</String>
+  <String Key="InGameUI007">勤务组</String>
+  <String Key="InGameUI008">训练组</String>
+  <String Key="InGameUI009">自定义</String>
+  <String Key="InGameUI010">动物</String>
+  <String Key="InGameUI011">炮手组</String>
+  <String Key="InGameUI012">我的船员</String>
+  <String Key="InGameUI013">世界地图</String>
+  <String Key="InGameUI014">船只建造</String>
+  <String Key="InGameUI015">设置</String>
+  <String Key="InGameUI016">读取存档</String>
+  <String Key="InGameUI017">退出游戏</String>
+  <String Key="InGameUI018">船体</String>
+  <String Key="InGameUI019">装饰</String>
+  <String Key="InGameUI020">食物</String>
+  <String Key="InGameUI021">杂项</String>
+  <String Key="InGameUI022">编辑船旗</String>
+  <String Key="InGameUI023">清空船体</String>
+  <String Key="InGameUI024">购买</String>
+  <String Key="InGameUI025">出售</String>
+  <String Key="InGameUI026">交互对象</String>
+  <String Key="InGameUI027">雇用</String>
+  <String Key="InGameUI028">开除</String>
+  <String Key="InGameUI029">全部</String>
+  <String Key="InGameUI030">属性值</String>
+  <String Key="InGameUI031">总值</String>
+  <String Key="InGameUI032">等级</String>
+  <String Key="InGameFlagEditor01">清空</String>
+  <String Key="InGameFlagEditor02">恢复默认</String>
+  <String Key="InGameTooltips01">拖动：</String>
+  <String Key="InGameTooltips02">指挥船员前往指定位置</String>
+  <String Key="InGameTooltips03">全体到那边去！</String>
+  <String Key="InGameTooltips04">选择攻击目标</String>
+  <String Key="InGameTooltips05">想干掉谁？</String>
+  <String Key="InGameTooltips06">点击：</String>
+  <String Key="InGameTooltips07">与船长附近的物体互动</String>
+  <String Key="InGameTooltips08">宝箱及其他可互动物件</String>
+  <String Key="InGameTooltips09">劫掠敌船</String>
+  <String Key="InGameTooltips10">先让自己脱离险境</String>
+  <String Key="InGameTooltips11">夺取敌船</String>
+  <String Key="InGameTooltips12">放下</String>
+  <String Key="InGameTooltips13">放下搬运的东西</String>
+  <String Key="InGameTooltips14">搬运</String>
+  <String Key="InGameTooltips15">举起并搬走</String>
+  <String Key="InGameTooltips16">也可以用来搬运动物</String>
+  <String Key="InGameTooltips17">教程</String>
+  <String Key="InGameTooltips18">需要帮助时按 F1</String>
+  <String Key="InGameTooltips19">挖掘</String>
+  <String Key="InGameTooltips20">点击使用铲子挖掘。</String>
+  <String Key="InGameTooltips21">能挖出什么就看运气了。</String>
+  <String Key="InGameTooltips22">先装备铲子才能挖掘！</String>
+  <String Key="InGameTooltips23">移动</String>
+  <String Key="InGameTooltips24">攻击</String>
+  <String Key="InGameTooltips25">互动</String>
+  <String Key="InGameTooltips26">劫掠</String>
+  <String Key="InGameTooltips27">夺取</String>
+  <String Key="InGameWorldMap01">声望</String>
+  <String Key="InGameWorldMap02">已击败的传奇海盗</String>
+  <String Key="InGameWorldMap03">情报不详</String>
+  <String Key="InGameWorldMap04">看不懂这张地图</String>
+  <String Key="InGameWorldMap05">岛屿</String>
+  <String Key="InGameWorldMap06">城镇</String>
+  <String Key="InGameWorldMap07">已探索</String>
+  <String Key="InGameWorldMap08">人口</String>
+  <String Key="InGameWorldMap09">酒馆</String>
+  <String Key="InGameWorldMap10">武器店</String>
+  <String Key="InGameWorldMap11">食品店</String>
+  <String Key="InGameWorldMap12">智慧图书馆</String>
+  <String Key="InGameWorldMap13">航海用品店</String>
+  <String Key="InGameWorldMap15">部落小屋</String>
+  <String Key="InGameWorldMap16">杂货店</String>
+  <String Key="InGameWorldMap17">驶向目的地</String>
+  <String Key="InGameWorldMap18">距离</String>
+  <String Key="InGameWorldMap19">危险程度</String>
+  <String Key="InGameWorldMap20">传奇强敌</String>
+  <String Key="InGameWorldMap21">海盗</String>
+  <String Key="InGameTooltips28">双击</String>
+  <String Key="InGameTooltips29">退出游戏</String>
+  <String Key="InGameTooltips30">以下情况无法存档：</String>
+  <String Key="InGameTooltips31">航行途中</String>
+  <String Key="InGameTooltips32">与其他船只遭遇时</String>
+  <String Key="InGameTooltips33">点击</String>
+  <String Key="InGameTooltips34">打开</String>
+  <String Key="InGameTooltips35">可调整泛光、音乐音量等设置</String>
+  <String Key="InGameTooltips36">动物是你的宠物……</String>
+  <String Key="InGameTooltips37">选个目的地，准备起航……</String>
+  <String Key="InGameTooltips38">读取存档</String>
+  <String Key="InGameTooltips39">想回到之前的进度时……</String>
+  <String Key="InGameTooltips40">查看船员概况……</String>
+  <String Key="InGameTooltips41">来造艘木筏吧……</String>
+  <String Key="InGameTooltips42">升级成功率</String>
+  <String Key="InGameTooltips43">你没有远程武器。</String>
+  <String Key="InGameTooltips44">所需训练点</String>
+  <String Key="InGameMessageWindow01">确认操作</String>
+  <String Key="InGameMessageWindow02">敌船还没劫掠，也没夺取。确定要离开吗？</String>
+  <String Key="InGameMessageWindow03">确定要拆掉整艘船吗？</String>
+  <String Key="InGameMessageWindow04">是</String>
+  <String Key="InGameMessageWindow05">否</String>
+  <String Key="BountyBoard01">有人最近在{1}岛上见过{0}。位置已标在你的地图上。船长，祝你好运！</String>
+  <String Key="BountyBoard02">获得 {0} 金币。</String>
+  <String Key="BountyBoard03">声望提高了 {0} 点。</String>
+  <String Key="BountyBoard04">悬赏板</String>
+  <String Key="BountyBoard05">看来你已经干掉目标了。喏，这是你的赏金。</String>
+  <String Key="BountyBoard06">领取赏金</String>
+  <String Key="BountyBoard07">眼下没有可接的悬赏。</String>
+  <String Key="BountyBoard08">按地图航行至{0}岛，除掉{1}！</String>
+  <String Key="BountyBoard09">关闭</String>
+  <String Key="BountyBoard10">悬赏追杀{0}。罪名：{1}。凭击杀证明领取赏金。</String>
+  <String Key="BountyBoard11">这活儿我接了！</String>
+  <String Key="BountyBoard12">不干！</String>
+  <String Key="BountyBoard13">犯下反人类罪</String>
+  <String Key="BountyBoard14">贩卖盗版游戏</String>
+  <String Key="BountyBoard15">把自家房子刷成粉红色</String>
+  <String Key="BountyBoard16">猥亵一只鸡</String>
+  <String Key="BountyBoard17">当街撒尿</String>
+  <String Key="BountyBoard18">公然伤风败俗</String>
+  <String Key="BountyBoard19">出老千</String>
+  <String Key="BountyBoard20">偷船</String>
+  <String Key="BountyBoard21">协助他人侵犯版权</String>
+  <String Key="BountyBoard22">喝得烂醉，还邋里邋遢</String>
+  <String Key="BountyBoard23">鼓吹专制</String>
+  <String Key="BountyBoard24">说了实话</String>
+  <String Key="BountyBoard25">下载一辆汽车</String>
+  <String Key="BountyBoard26">看太多《奥普拉秀》</String>
+  <String Key="BountyBoard27">把帽子当裤子穿</String>
+  <String Key="BountyBoard28">跟国王的老婆上床</String>
+  <String Key="BountyBoard29">跟王后的老公上床</String>
+  <String Key="BountyBoard30">抢了我的朗姆酒</String>
+  <String Key="BountyBoard31">私设朗姆酒作坊</String>
+  <String Key="BountyBoard32">盗版《像素海盗》</String>
+  <String Key="BountyBoard33">酒后驾驶小艇</String>
+  <String Key="BountyBoard34">夺走公主的初夜</String>
+  <String Key="BountyBoard35">船牌过期</String>
+  <String Key="BountyBoard36">私录美式橄榄球职业联赛</String>
+  <String Key="BountyBoard37">擅自改装自己的国际象棋</String>
+  <String Key="BountyBoard38">拙劣地模仿阿列克斯‧波伊斯基</String>
+  <String Key="BountyBoard39">把牛肉煮过了头</String>
+  <String Key="BountyBoard40">贩卖濒危动物</String>
+  <String Key="BountyBoard41">偷走王后的束身衣</String>
+  <String Key="BountyBoard42">把裤子当帽子戴</String>
+  <String Key="BountyBoard43">给贵宾犬喂毒品</String>
+  <String Key="BountyBoard44">当了个该死的间谍</String>
+  <String Key="BountyBoard45">兜售假藏宝图</String>
+  <String Key="BountyBoard46">身为恶棍却风流倜傥</String>
+  <String Key="BountyBoard47">在酒馆地板上拉屎</String>
+  <String Key="BountyBoard48">朝水手同伴扔屎</String>
+  <String Key="MouseHovers01">弹药</String>
+  <String Key="MouseHovers02">库存</String>
+  <String Key="MouseHovers03">就绪</String>
+  <String Key="MouseHovers04">已装填</String>
+  <String Key="MouseHovers05">内含</String>
+  <String Key="MouseHovers06">是</String>
+  <String Key="MouseHovers07">否</String>
+  <String Key="PirateCard01">近战武器</String>
+  <String Key="PirateCard02">远程武器</String>
+  <String Key="PirateCard03">被动道具</String>
+  <String Key="PirateCard04">发薪</String>
+  <String Key="PirateCard05">全员发薪</String>
+  <String Key="PirateCard06">浏览</String>
+  <String Key="PirateCard07">分组</String>
+  <String Key="PirateCard08">钩索登船</String>
+  <String Key="PirateCard09">火炮</String>
+  <String Key="PirateCard10">等级</String>
+  <String Key="PirateCard11">发放薪水</String>
+  <String Key="PirateCard12">恢复士气</String>
+  <String Key="PirateCard13">经验</String>
+  <String Key="PirateCard14">生命</String>
+  <String Key="PirateCard15">钩索登船</String>
+  <String Key="PirateCard16">战斗中允许这名海盗用钩索离开己方船只吗？</String>
+  <String Key="PirateCard17">所属分组</String>
+  <String Key="PirateCard18">这名海盗编入哪一组？</String>
+  <String Key="PirateCard19">撤退</String>
+  <String Key="PirateCard20">这名海盗在战斗中受伤虚弱时，可以撤回己方船只吗？</String>
+  <String Key="PirateCard21">操炮</String>
+  <String Key="PirateCard22">战斗中允许这名海盗使用火炮吗？</String>
+  <String Key="PirateCard23">特性</String>
+  <String Key="PirateCard24">伤害</String>
+  <String Key="PirateCard25">攻击速度</String>
+  <String Key="PirateCard26">击退</String>
+  <String Key="PirateCard27">攻击范围</String>
+  <String Key="PirateCard28">品阶</String>
+  <String Key="PirateCard29">撤退</String>
+  <String Key="PirateCard30">接舷手</String>
+  <String Key="PirateCard31">炮手</String>
+  <String Key="PirateCard32">自定义 1</String>
+  <String Key="PirateCard33">自定义 2</String>
+  <String Key="PirateCard34">退出</String>
+  <String Key="PirateCard35">力量</String>
+  <String Key="PirateCard36">体质</String>
+  <String Key="PirateCard37">灵巧</String>
+  <String Key="PirateCard38">敏捷</String>
+  <String Key="PirateCard39">智力</String>
+  <String Key="PirateCard40">幸运</String>
+  <String Key="PirateCard41">+伤害</String>
+  <String Key="PirateCard42">+生命回复</String>
+  <String Key="PirateCard43">+额外经验</String>
+  <String Key="PirateCard44">+远程伤害</String>
+  <String Key="PirateCard45">+闪避潜力（%）</String>
+  <String Key="PirateCard46">+暴击潜力（%）</String>
+  <String Key="PirateCard47">+护甲</String>
+  <String Key="PirateCard48">+命中潜力（%）</String>
+  <String Key="PirateCard49">+移速（%）</String>
+  <String Key="PirateCard50">+生命值</String>
+  <String Key="PirateCard51">+攻击速度</String>
+  <String Key="WeaponBoostDescriptions01">有 {0}% 几率招架攻击</String>
+  <String Key="WeaponBoostDescriptions02">有 {0}% 几率使本次攻击伤害提高 {1}%</String>
+  <String Key="WeaponBoostDescriptions03">有 {0}% 几率造成暴击</String>
+  <String Key="WeaponBoostDescriptions04">有 {0}% 几率造成流血，持续 10 秒，每秒造成相当于攻击伤害 {1}% 的伤害</String>
+  <String Key="WeaponBoostDescriptions05">有 {0}% 几率偷取 {1} 金币</String>
+  <String Key="WeaponBoostDescriptions06">有 {0}% 几率在 0.1 秒后再次攻击</String>
+  <String Key="WeaponBoostDescriptions07">有 {0}% 几率捕获动物</String>
+  <String Key="WeaponBoostDescriptions08">有 {0}% 几率使击退效果提高 {1}%</String>
+  <String Key="WeaponBoostDescriptions09">群星将划过夜空</String>
+  <String Key="WeaponBoostDescriptions10">有 {0}% 几率直接击杀生命值低于 {1}% 的敌人</String>
+  <String Key="WeaponBoostDescriptions11">有 {0}% 几率使敌人眩晕 {1} 秒</String>
+  <String Key="WeaponBoostDescriptions12">有 {0}% 几率使敌人灼烧，持续 {1} 秒，每秒造成 3% 伤害</String>
+  <String Key="WeaponBoostDescriptions13">有 {0}% 几率击中面前所有敌人</String>
+  <String Key="WeaponBoostDescriptions14">有 {0}% 几率使下次攻击的范围翻倍</String>
+  <String Key="WeaponBoostDescriptions15">有 {0}% 几率使敌人中毒</String>
+  <String Key="TextLibrary0">门儿都没有！</String>
+  <String Key="TextLibrary1">我没那个心情。</String>
+  <String Key="TextLibrary2">滚一边去！</String>
+  <String Key="TextLibrary3">去他的！</String>
+  <String Key="TextLibrary4">想都别想！</String>
+  <String Key="TextLibrary5">我在这儿瞎耽误什么工夫！</String>
+  <String Key="TextLibrary6">这事儿没戏。</String>
+  <String Key="TextLibrary7">滚蛋！</String>
+  <String Key="TextLibrary8">不！不！不！</String>
+  <String Key="TextLibrary9">我宁可跟鲨鱼赌一把！</String>
+  <String Key="TextLibrary10">你可真烦！</String>
+  <String Key="TextLibrary11">这鬼地方真够烂的！</String>
+  <String Key="TextLibrary12">谁准你跟我称兄道弟了？</String>
+  <String Key="TextLibrary13">这位先生，我是真看你不顺眼。</String>
+  <String Key="TextLibrary14">个擦甲板的……</String>
+  <String Key="TextLibrary15">旱鸭子！</String>
+  <String Key="TextLibrary16">闭嘴！</String>
+  <String Key="TextLibrary17">少扯那些鬼话！</String>
+  <String Key="TextLibrary18">啰唆，啰唆，真啰唆！</String>
+  <String Key="TextLibrary19">看见你我就想吐！</String>
+  <String Key="TextLibrary20">你打起架来准跟头奶牛似的！</String>
+  <String Key="TextLibrary21">老天爷啊，[X]！</String>
+  <String Key="TextLibrary22">你那条臭裤衩该洗了！</String>
+  <String Key="TextLibrary23">有两下子！</String>
+  <String Key="TextLibrary24">不赖嘛！</String>
+  <String Key="TextLibrary25">这我喜欢！</String>
+  <String Key="TextLibrary26">嚯！</String>
+  <String Key="TextLibrary27">唔……</String>
+  <String Key="TextLibrary28">好得很！</String>
+  <String Key="TextLibrary29">太棒了！</String>
+  <String Key="TextLibrary31">[X]，我看你挺顺眼的！</String>
+  <String Key="TextLibrary32">[X]，咱俩准能处成好朋友！</String>
+  <String Key="TextLibrary33">下一轮朗姆酒我请！</String>
+  <String Key="TextLibrary34">[X]，你说咱们这交情往后会怎样？</String>
+  <String Key="TextLibrary35">这下可有乐子了！</String>
+  <String Key="TextLibrary36">一条船，一辈子的交情！</String>
+  <String Key="TextLibrary37">[X]，满船海盗我最喜欢你！</String>
+  <String Key="TextLibrary38">少废话，多抢点！</String>
+  <String Key="TextLibrary39">要是土拨鼠会搬木头，一只能搬几根木头来着？</String>
+  <String Key="TextLibrary40">我这肚子都馋冒险啦！</String>
+  <String Key="TextLibrary41">怎么朗姆酒回回都能喝光？</String>
+  <String Key="TextLibrary42">想干嘛就干嘛，海盗多自在！你就是海盗！</String>
+  <String Key="TextLibrary43">呀嗬，今天这海一股馊味。</String>
+  <String Key="TextLibrary44">姑娘们都上哪儿去了？</String>
+  <String Key="TextLibrary45">[X]，咱们啥时候到托尔图加港？</String>
+  <String Key="TextLibrary46">七十二条美人鱼，再来一瓶朗姆酒！</String>
+  <String Key="TextLibrary47">可比一桶腥鱼饵有意思多了！</String>
+  <String Key="TextLibrary48">[X]，你这派头，我看着顺眼！</String>
+  <String Key="TextLibrary49">日子让你得了坏血病？那就榨杯柠檬汁！</String>
+  <String Key="TextLibrary50">千千万万只天杀的蓝皮烂藤壶！</String>
+  <String Key="TextLibrary51">连海盗那声“呀嗬”你都不会？</String>
+  <String Key="TextLibrary52">瞧瞧咱的船！多威风！</String>
+  <String Key="TextLibrary53">你爹是条好汉。给他争口气！</String>
+  <String Key="TextLibrary54">[X]，我瞧你不顺眼！</String>
+  <String Key="TextLibrary55">[X]，咱俩成不了朋友！</String>
+  <String Key="TextLibrary56">[X]，我才不跟你喝酒！</String>
+  <String Key="TextLibrary57">[X]，怎么又是你！</String>
+  <String Key="TextLibrary58">这下可要坏事！</String>
+  <String Key="TextLibrary59">我是橡皮你是胶，骂我的话全弹回去粘你身上！</String>
+  <String Key="TextLibrary60">[X]，我以前养的狗都比你机灵。</String>
+  <String Key="TextLibrary61">[X]，我瞧不上你。我留下就图分赃！</String>
+  <String Key="TextLibrary62">臭烘烘的那玩意儿！</String>
+  <String Key="TextLibrary63">帮我把[X]升个级！</String>
+  <String Key="TextLibrary64">[X]该磨磨了！</String>
+  <String Key="TextLibrary65">是，长官！</String>
+  <String Key="TextLibrary66">承惠，100 金币！</String>
+  <String Key="TextLibrary67">你的武器我来升级！</String>
+  <String Key="TextLibrary68">别管我，你忙你的！</String>
+  <String Key="TextLibrary69">我就是路过！</String>
+  <String Key="TextLibrary70">外套不错嘛！</String>
+  <String Key="TextLibrary71">当心点，这镇上扒手多得很！</String>
+  <String Key="TextLibrary72">好天气啊！</String>
+  <String Key="TextLibrary73">你在海上走了多久？</String>
+  <String Key="TextLibrary74">老水手！</String>
+  <String Key="TextLibrary75">叫你老伙计，还是好兄弟？</String>
+  <String Key="TextLibrary76">明白了没……？</String>
+  <String Key="TextLibrary77">这下可有好戏了！</String>
+  <String Key="TextLibrary78">冒险在等着咱们呢！</String>
+  <String Key="TextLibrary79">能跟你聊两句吗？</String>
+  <String Key="TextLibrary80">我爹跟你爹可是老相识！</String>
+  <String Key="TextLibrary81">我想找个姑娘！</String>
+  <String Key="TextLibrary82">兜里要是再多几个金币就好了！</String>
+  <String Key="TextLibrary83">下一杯我请！</String>
+  <String Key="TextLibrary84">头一杯兑水朗姆酒就挺带劲！</String>
+  <String Key="TextLibrary85">正愁没乐子呢，谢啦！</String>
+  <String Key="TextLibrary86">呀嗬！</String>
+  <String Key="TextLibrary87">报告！我看见……水了！</String>
+  <String Key="TextLibrary88">想干嘛就干嘛，海盗多自在。你就是海盗！</String>
+  <String Key="TextLibrary89">灰归灰，钱归我！</String>
+  <String Key="TextLibrary90">战利品归我！</String>
+  <String Key="TextLibrary91">瞧我这眼罩，还能有假？</String>
+  <String Key="TextLibrary92">给我讲讲幽灵海盗的故事吧！</String>
+  <String Key="TextLibrary93">今天我可不想去铲艉甲板上的屎。</String>
+  <String Key="TextLibrary94">当海盗可上瘾了。少只手试试？这辈子都得挂钩！</String>
+  <String Key="TextLibrary95">糟了，我家炉火还开着！</String>
+  <String Key="TextLibrary96">我有一罐土！</String>
+  <String Key="TextLibrary97">我喜欢乌龟。</String>
+  <String Key="TextLibrary98">嚯，你该洗澡了！</String>
+  <String Key="TextLibrary99">玩海盗的游戏，要么浮着，要么死！</String>
+  <String Key="TextLibrary100">我亲娘劝过我别当海盗……唉，兴许她说得对。</String>
+  <String Key="TextLibrary101">该死的橡皮鸡……</String>
+  <String Key="TextLibrary102">[X]，啊嗬！</String>
+  <String Key="TextLibrary103">[X]，幸会！</String>
+  <String Key="TextLibrary104">嘿，[X]！</String>
+  <String Key="TextLibrary105">[X]，老伙计！</String>
+  <String Key="TextLibrary106">[X]，近来可好？</String>
+  <String Key="TextLibrary107">哟，这不是[X]嘛！</String>
+  <String Key="TextLibrary108">[X]，你好哇！</String>
+  <String Key="TextLibrary109">哎哟，瞧瞧谁来了！[X]！</String>
+  <String Key="TextLibrary110">嗨，[X]！</String>
+  <String Key="TextLibrary111">呀嗬。</String>
+  <String Key="TextLibrary112">等会儿……</String>
+  <String Key="TextLibrary113">拿好喽……</String>
+  <String Key="TextLibrary114">马上来！</String>
+  <String Key="TextLibrary115">来点朗姆酒！</String>
+  <String Key="TextLibrary116">给我倒杯兑水朗姆酒！</String>
+  <String Key="TextLibrary117">给我来点喝的！</String>
+  <String Key="TextLibrary118">快给我上酒！</String>
+  <String Key="TextLibrary119">瘦竹竿，快把你那破酒端来！</String>
+  <String Key="TextLibrary120">只有朗姆酒跟我亲。</String>
+  <String Key="TextLibrary121">谁敢碰我这杯酒，后果自负。</String>
+  <String Key="TextLibrary122">哟嗬嗬，朗姆酒来一瓶！</String>
+  <String Key="TextLibrary123">这儿是那家“人渣酒吧”吗？</String>
+  <String Key="TextLibrary124">来呀，伙计们，唱起来！</String>
+  <String Key="TextLibrary125">这点酒哪够我喝的！</String>
+  <String Key="TextLibrary126">呀嗬，起航找麦酒去！</String>
+  <String Key="TextLibrary127">醉了，醉得连海都在晃！</String>
+  <String Key="TextLibrary128">给我过来！</String>
+  <String Key="TextLibrary129">到主人这儿来！</String>
+  <String Key="TextLibrary130">到我头上来！</String>
+  <String Key="TextLibrary131">跟紧！</String>
+  <String Key="TextLibrary132">好小子，过来！</String>
+  <String Key="TextLibrary133">出发！</String>
+  <String Key="TextLibrary134">上那边去！</String>
+  <String Key="TextLibrary135">去那儿！</String>
+  <String Key="TextLibrary136">走走走！</String>
+  <String Key="TextLibrary137">到那边去！</String>
+  <String Key="TextLibrary138">动起来，快快快！</String>
+  <String Key="TextLibrary144">你让我干什么玩意儿？</String>
+  <String Key="TextLibrary146">船长，滚一边儿去！</String>
+  <String Key="TextLibrary147">我不干！</String>
+  <String Key="TextLibrary149">要绞要枪毙随你，这活我不干！</String>
+  <String Key="TextLibrary150">从没见过你这么烂的船长！</String>
+  <String Key="TextLibrary151">哪个老大咽气了，轮得到你发号施令？</String>
+  <String Key="TextLibrary153">恕我直言，这活您另请高明吧。</String>
+  <String Key="TextLibrary154">得令，船长！</String>
+  <String Key="TextLibrary155">嚯，交给我吧，长官！</String>
+  <String Key="TextLibrary156">乐意效劳，船长！</String>
+  <String Key="TextLibrary157">遵命！</String>
+  <String Key="TextLibrary158">当然，长官！</String>
+  <String Key="TextLibrary159">乐意效劳！</String>
+  <String Key="TextLibrary160">我这就去办！</String>
+  <String Key="TextLibrary161">这就去！</String>
+  <String Key="TextLibrary163">干咱这行的就是歇不下来！</String>
+  <String Key="TextLibrary164">那条船，咱们要了！</String>
+  <String Key="TextLibrary165">把那艘船夺下来！</String>
+  <String Key="TextLibrary166">那艘船归咱们了！</String>
+  <String Key="TextLibrary167">轰！</String>
+  <String Key="TextLibrary168">快瞧，炸开花了！</String>
+  <String Key="TextLibrary169">通通炸个稀烂！</String>
+  <String Key="TextLibrary170">干活去！</String>
+  <String Key="TextLibrary171">别偷懒！</String>
+  <String Key="TextLibrary172">还不动手，小心我送你上绞架！</String>
+  <String Key="TextLibrary173">还是说，你更想走跳板喂鱼？</String>
+  <String Key="TextLibrary174">在世界地图上选个目的地！</String>
+  <String Key="TextLibrary175">咱们这就扬帆，前往(A)！</String>
+  <String Key="TextLibrary176">领航员，朝(A)进发！</String>
+  <String Key="TextLibrary177">漂了这么久，总算到了！</String>
+  <String Key="TextLibrary178">没想到，竟让咱们发现了(A)！</String>
+  <String Key="TextLibrary179">该起航了！</String>
+  <String Key="TextLibrary180">准备好！</String>
+  <String Key="TextLibrary181">起锚，升后帆！</String>
+  <String Key="TextLibrary182">该抛钩登船了！</String>
+  <String Key="TextLibrary183">抄起你们的钩索！</String>
+  <String Key="TextLibrary184">呃！</String>
+  <String Key="TextLibrary185">啊呀！</String>
+  <String Key="TextLibrary186">唔……</String>
+  <String Key="TextLibrary187">啊——</String>
+  <String Key="TextLibrary188">哎哟！</String>
+  <String Key="TextLibrary189">疼！</String>
+  <String Key="TextLibrary190">开火！</String>
+  <String Key="TextLibrary192">我要吃的！</String>
+  <String Key="TextLibrary193">得有个厨子给咱们做饭！</String>
+  <String Key="TextLibrary194">饿死我了！</String>
+  <String Key="TextLibrary195">给我口吃的，再饿下去要死人了！</String>
+  <String Key="TextLibrary196">我现在能吞下一整匹马！</String>
+  <String Key="TextLibrary197">我这肚子饿得慌！</String>
+  <String Key="TextLibrary198">混账东西，给我们饭吃！</String>
+  <String Key="TextLibrary199">朗姆酒怎么又没了？！</String>
+  <String Key="TextLibrary200">是，长官！</String>
+  <String Key="TextLibrary201">都给我守规矩！</String>
+  <String Key="TextLibrary202">立定！</String>
+  <String Key="TextLibrary203">你好！</String>
+  <String Key="TextLibrary204">呛嚯！</String>
+  <String Key="TextLibrary205">嘿哟，噗！</String>
+  <String Key="TextLibrary206">砍！砍！砍！</String>
+  <String Key="TextLibrary207">突袭！劫掠！</String>
+  <String Key="TextLibrary208">嗷——！</String>
+  <String Key="TextLibrary209">哈哈哈！</String>
+  <String Key="TextLibrary210">我的胖宝贝！</String>
+  <String Key="TextLibrary211">哇哈哈哈！</String>
+  <String Key="TextLibrary212">海盗最爱看什么分级的电影？当然是“啊——尔”级！</String>
+  <String Key="TextLibrary213">风浪越大，咱的船越稳。呀嗬！</String>
+  <String Key="TextLibrary214">海盗就该这么活。呀嗬！</String>
+  <String Key="TextLibrary215">哟嗬嗬！</String>
+  <String Key="TextLibrary216">啊嗬！</String>
+  <String Key="TextLibrary218">这附近有油水可捞吗？</String>
+  <String Key="TextLibrary219">唔……</String>
+  <String Key="TextLibrary220">呀嗬！走，搅他个浪翻天！</String>
+  <String Key="TextLibrary221">我的酒呢！</String>
+  <String Key="TextLibrary222">醉倒的水手呀，你拿他怎么办！</String>
+  <String Key="TextLibrary223">谁会唱水手号子？</String>
+  <String Key="TextLibrary224">纸牌搁哪儿了？</String>
+  <String Key="TextLibrary225">今天谁值更？</String>
+  <String Key="TextLibrary226">再给我叫个水手来！</String>
+  <String Key="TextLibrary227">日子挺美，我可是海盗，能不美吗？</String>
+  <String Key="TextLibrary228">曼波！</String>
+  <String Key="TextLibrary229">赞波！</String>
+  <String Key="TextLibrary230">阿咕咕！</String>
+  <String Key="TextLibrary231">阿叽叽！</String>
+  <String Key="TextLibrary232">拉咕！</String>
+  <String Key="TextLibrary233">死人守得住秘密！</String>
+  <String Key="TextLibrary234">得坏血病的癞皮狗！</String>
+  <String Key="TextLibrary235">把他吊上桁端！</String>
+  <String Key="TextLibrary236">一个也别留！</String>
+  <String Key="TextLibrary237">绝不留情！</String>
+  <String Key="TextLibrary238">你这挨千刀的！</String>
+  <String Key="TextLibrary239">小无赖！</String>
+  <String Key="TextLibrary240">你还差得远呢！呀嗬！</String>
+  <String Key="TextLibrary241">看我打掉你一嘴牙！</String>
+  <String Key="TextLibrary242">揍他们个满脸开花！</String>
+  <String Key="TextLibrary243">不立刻投降，就别想活命！</String>
+  <String Key="TextLibrary244">能抢就抢，到手的绝不还！</String>
+  <String Key="TextLibrary245">放倒那家伙！</String>
+  <String Key="TextLibrary246">滚远点，小混蛋！</String>
+  <String Key="TextLibrary247">去海底见戴维‧琼斯吧！</String>
+  <String Key="TextLibrary248">看我把你震得龙骨都散架！</String>
+  <String Key="TextLibrary249">看我把你串成肉串！</String>
+  <String Key="TextLibrary250">我来这儿就图揍人喝酒。巧了，酒刚喝光！</String>
+  <String Key="TextLibrary251">今天教你一课，又长又尖，瞧好了！呀嗬！</String>
+  <String Key="TextLibrary252">咱俩过两招，准是我赢。</String>
+  <String Key="TextLibrary253">真香！</String>
+  <String Key="TextLibrary254">有吃的！</String>
+  <String Key="TextLibrary255">开饭喽！</String>
+  <String Key="TextLibrary256">有口粮了！</String>
+  <String Key="TextLibrary257">好了！</String>
+  <String Key="TextLibrary258">下一个！</String>
+  <String Key="TextLibrary259">收帆！</String>
+  <String Key="TextLibrary260">停船！</String>
+  <String Key="TextLibrary261">停，停，快停啊——！</String>
+  <String Key="TextLibrary262">抛锚！</String>
+  <String Key="PirateAttitude0">他嘴上刻薄。长官也好，同船的伙计也好，他逮谁都要顶两句，数落起人来尤其快活。</String>
+  <String Key="PirateAttitude1">他生性快活。没什么能让他垂头丧气，到了海上，他天天都觉得艳阳高照。</String>
+  <String Key="PirateAttitude2">他总是郁郁寡欢。也不知为什么，没见他有过几天舒心日子。</String>
+  <String Key="PirateAttitude3">他爱冷嘲热讽，看什么都不顺眼。一对交好的朋友，常常让他几句话挑拨得动起手来。</String>
+  <String Key="PirateAttitude4">他是个懒骨头。旁人一转身，他就放下手里的活。</String>
+  <String Key="PirateAttitude5">他脑子不灵光。跟一袋砖头比起来，大概能打个平手。</String>
+  <String Key="PirateAttitude6">他自命不凡。跟人说话时，那鼻子都快翘上天了。</String>
+  <String Key="PirateAttitude7">他胆子大。要给他起个外号，“大胆”二字再合适不过。</String>
+  <String Key="PirateAttitude8">他英气逼人。论胆量是条好汉，论长相是个俊俏的浪子。</String>
+  <String Key="PirateAttitude9">他勇猛过人。一身好武艺，临阵从没退过半步。</String>
+  <String Key="PirateAttitude10">他很会照顾人。手头一有空，就去看看谁需要搭把手。</String>
+  <String Key="PirateAttitude11">他生性爱冒险。撬开宝箱、拔刀交锋，是他最快活的时候。</String>
+  <String Key="PirateAttitude12">他天生能当领头人。哪怕局面再糟，他也会站出来拿主意。</String>
+  <String Key="PirateBuild0">他身材矮实，个头不高，胖瘦倒是刚好。</String>
+  <String Key="PirateBuild1">他胖乎乎的，腰间的游泳圈少说也有四层。</String>
+  <String Key="PirateBuild2">他身形瘦削，胳膊腿儿都细得可怜。</String>
+  <String Key="PirateBuild3">他很胖，大肚腩快把衣服的线缝撑开了。</String>
+  <String Key="PirateBuild4">他筋骨强健，立桅杆、甩钩索样样拿手，力气大得像头牛。</String>
+  <String Key="PirateBuild5">他体弱多病，一阵大风都能把他吹倒。</String>
+  <String Key="PirateBuild6">他体格结实，一看就是干惯了重活的人。</String>
+  <String Key="PirateBuild7">他浑身肌肉，抬腿能踢出骡子的力道，徒手能把一匹马摔倒。</String>
+  <String Key="PirateBuild8">他身上伤疤纵横，从胸口一直排到后背。此人上过战场。</String>
+  <String Key="PirateBuild9">他皮肤黝黑粗韧，像一张经烈日反复晒透的老皮革。</String>
+  <String Key="PiratePast0">他从前是个商人，推销起货物来，连遥远的暗海都跑过。</String>
+  <String Key="PiratePast1">他从前是个议员。一场飞来横祸，让他的仕途拐了个匪夷所思的弯。</String>
+  <String Key="PiratePast2">他从前是个小偷。干到最后升成海盗，也算顺理成章。</String>
+  <String Key="PiratePast3">他从前是个神父。祈祷得腻了，决定自己动手解决问题。</String>
+  <String Key="PiratePast4">他从前开店做生意，一次失手打死了贼，结果遭到放逐。</String>
+  <String Key="PiratePast5">他从前是个杀人犯。一生没做过一件好事，活着就为杀人。</String>
+  <String Key="PiratePast6">他曾是黑海之门的黑卫。后来背上了莫须有的罪名，遭人驱逐，这才下海为盗。</String>
+  <String Key="PiratePast7">他从前是个刺客，在故乡接活。直到有天，他杀错了人。</String>
+  <String Key="PiratePast8">他从前是个铁匠。手艺糟透了，他自己也干烦了。</String>
+  <String Key="PiratePast9">他从前是个园丁，种什么都活。偏偏椰子实在难找，他只好另谋生路。</String>
+  <String Key="PiratePast10">他从前替贵族出面决斗。直到一颗子弹打中胳膊，他输了决斗，也收了剑。</String>
+  <String Key="PiratePast11">他从前是个乐师，最拿手的是里拉琴。许多华堂都回荡过他的琴声，直到同行们合起伙来对他下了手。</String>
+  <String Key="PiratePast12">他曾被人扣作人质。劫匪左等右等也没等来赎金，干脆把他丢在岛上。他只好去当地酒馆借酒消愁。</String>
+  <String Key="PiratePast13">他从前测绘地形，自个儿绘图，谁出价高就卖给谁。后来这门生意被取缔了。</String>
+  <String Key="PiratePast14">他从前是个雇佣兵，靠手里的剑讨生活。剑一出鞘，他心里才踏实。</String>
+  <String Key="PiratePast15">他从前在酒馆旁的地下斗场摔跤。丢了第二根手指以后，他决定换个安全点的行当，比如当海盗。</String>
+  <String Key="PiratePast16">他从前专拆人姻缘，勾搭上有家室的人再敲诈钱财。上一位遭殃的总督没给钱，倒花钱雇了个刺客追他。</String>
+  <String Key="PiratePast17">他从前是个赌徒，常在酒馆掷骰子赚酒钱。后来一路连输，被人扫地出门，这才投奔了你。</String>
+  <String Key="PiratePast18">他从前放羊。整天守着羊群，老盼着日子能过得刺激一点。后来他当真去了。</String>
+  <String Key="PiratePast19">他从前是合唱团的歌手，跟着乐师辗转各地酒馆。唱到灵感枯竭，他便来海盗堆里找新歌。</String>
+  <String Key="PiratePast20">他从前是个体操运动员，随泛奥代表队环游世界。后来压力实在太大，索性全都抛下，当了海盗。</String>
+  <String Key="PiratePast21">他从前骑鲨冲浪。据说他能骑着鲨鱼冲进鲸鱼嘴里，再从喷水孔里钻出来，差点儿就出了名。反正他自己是这么说的。</String>
+  <String Key="PiratePast22">他从前是个潜水员，常从渔船跳进水里，到沉船中寻宝。捞了几回都是空手，他便决定多弄沉几艘。</String>
+  <String Key="PiratePast23">他从前靠打鱼为生。丢了第三条渔船之后，他决定干脆当海盗，专抢渔夫。</String>
+  <String Key="PiratePast24">他从前是个救火员。先后点着三座镇子，因纵火被判死刑，行刑前跑了。</String>
+  <String Key="PiratePast25">他从前是个银行家。镇民发现银行里一个子儿也没剩，找他要个说法。他给的答复是出海当海盗。</String>
+  <String Key="PiratePast26">他从前是个宇航员。飞船误入时空裂隙，坠毁在此。他伤透了心，就此过起海盗日子。</String>
+  <String Key="PiratePast27">他从前就是个海盗。干这行的年头太久，得往上辈子算。</String>
+  <String Key="PiratePast28">他从前是个法力高强的巫师。后来发现世上压根没有魔法，就改当海盗了。</String>
+  <String Key="PiratePast29">他从前是个考古学家，可惜生早了。没有纳粹可打，没有圣杯可挖，连颗水晶骷髅头都找不着。</String>
+  <String Key="PiratePast30">他从前是个英雄。亲过的公主原来是失散多年的妹妹，妹妹跟走私犯跑了，亲爹还想要他的命。没过多久他就当了海盗。</String>
+  <String Key="PiratePast31">他从前是个走私犯，曾把十三个矮个子藏进鱼桶，偷运到城里一处凶险的地界。</String>
+  <String Key="PiratePast32">他从前是个律师。有一回，他告错了人。</String>
+  <String Key="PiratePast33">他从前是得克萨斯州的地主，经营着一座钻井平台。井钻腻了，就出来当海盗。</String>
+  <String Key="PiratePast34">他从前是个搞盗版的。盗的软件太多，竟把自己也盗进了异次元。</String>
+  <String Key="PiratePast35">他从前是个游戏开发者。生命值当真是零，生活也是。</String>
+  <String Key="PiratePast36">他从前是个魔神。身后老跟着一群怪企鹅，走着走着就炸了。</String>
+  <String Key="PiratePast37">他从前住在箱子里。核战过后，族人把自己封在一个大箱子里，整整两百年。开箱那天，他莫名其妙就去当了海盗。</String>
+  <String Key="PiratePast38">他从前是个特工。历经三部曲的冒险，从妄图吞噬众生的野蛮种族手中救下了整个银河。后来他死了，成了有自我意识的半神，又嫌日子无聊，便来当海盗。</String>
+  <String Key="PiratePast39">他从前是个忍者。父亲死于宿敌之手，他历经千难万险才手刃仇人。大仇得报，再无去处，就当了海盗。</String>
+  <String Key="PiratePast40">他从前是个武士。刀上染过上百名敌人的血，一度名利双收。后来他抛下往事，当了海盗。要问缘由？半点也没有。</String>
+  <String Key="PiratePast41">他从前是拳坛新秀。一番恩怨之后，昔日与他交过手的恩师在擂台上身受重伤。他发誓要当海盗，为师父报这笔……没死之仇。</String>
+  <String Key="PiratePast42">他从前是个风光无限的名模。闪光灯和聚光灯晃得他发慌，一转身当了海盗。</String>
+  <String Key="PiratePast43">他从前是个弓箭手。狩猎时，他与国王同时瞄准一头野猪，却不慎射死了国王。王国至今还悬赏他的人头。</String>
+  <String Key="PiratePast44">他从前专给总督们的宅邸做装潢。如今轮到你的船了。亲爱的，这艘船非得美得叫人尖叫才行！</String>
+  <String Key="PiratePast45">他从前是个圣骑士，为领主、国王和故土而战。偏偏一步踩进时空裂隙，掉进了海盗模拟游戏。</String>
+  <String Key="PiratePast46">他从前是个北欧狂战士。在格陵兰一脚踩空掉进洞里，让北极光一把捞起来，啪叽扔进了海盗模拟游戏。</String>
+  <String Key="PiratePast47">他从前是个木匠。不知怎的，身后跟了一大群人，弄得他心里发慌。为避开麻烦，他干脆当了海盗。</String>
+  <String Key="PiratePast48">他从前卖二手船，拜大名鼎鼎的推销员斯坦为师。后来他也想亲自闯闯大海。</String>
+  <String Key="PiratePast49">他从前是个有名的海盗。后来发现，再狠的骂人话也不如真刀好使，这才决定当个货真价实的海盗。</String>
+  <String Key="PiratePast50">他从前是个德鲁伊，为不知感恩的镇民调制神奇药水。镇民糟蹋了那身药力，只用它把穿盔甲的人揍进土里，连个由头都没有。</String>
+  <String Key="PiratePast51">他是来自异乡泰拉瑞亚的海盗。谁知道他经历过多少冒险？只知道他格外喜欢巫毒娃娃和挖矿。</String>
+  <String Key="PiratePast52">他曾是维塔利‧基尔普。说白了，这人就是游戏开发者，是创世神、是头号人物。别惹他，小心他给你整出只“缺号”来！平常倒跟普通海盗没什么两样……真的吗？</String>
+  <String Key="PiratePast53">他曾是亚历山大‧波伊斯基。好了，这自我宣传也该有个限度！人是挺酷，可这也太爱出风头了吧！要是把他和维塔利放在同一条船上，会闹出什么事？</String>
+  <String Key="PiratePast54">他从前是个太空海盗。星海、大海，不都差不多嘛？原理总归是一样的，他一定能上手。大概吧。</String>
+  <String Key="PiratePast55">他从前是个赛马骑手。一场赛下来，人和马冲进了海里，一路跑到这片群岛。他打算回程之前先让马歇歇。</String>
+  <String Key="PiratePast56">他从前是个疯神。那些时空裂隙，还有这一桩桩疯事，全是这家伙闹出来的。</String>
+  <String Key="PiratePast57">他从前是个疯狂科学家。要问为什么嘛，外星人……</String>
+  <String Key="PiratePast58">他从前是个鱼贩。受够了低三下四的日子，便动身去找冒险！</String>
+  <String Key="PiratePast59">他从前是个药剂师，整天调药水、配药膏。可他太想出去闯荡，终究没守住药铺。</String>
+  <String Key="PiratePast60">他从前做假发，替总督们扑粉梳妆，心里向往的却是扬帆远海。</String>
+  <String Key="PiratePast61">他从前是个马鞍匠，双手常年跟皮革较劲，终于干烦了。</String>
+  <String Key="PiratePast62">他从前做帽饰衣裳，做好了便卖给路过的客人。一间小店，终究装不下他的心思。</String>
+  <String Key="PiratePast63">他从前是个制帽匠，以式样繁多的帽子闻名。有天他做了顶海盗帽，心想，哪个海盗不是从头干起的？</String>
+  <String Key="PiratePast64">他从前是个箍桶匠，大小木桶做了无数。后来他想明白了，比起替人装朗姆酒，他更想把酒抢来喝。</String>
+  <String Key="PiratePast65">他从前是个制砖匠。揉泥揉够了，便打算亲手给自己砌个前程。</String>
+  <String Key="PiratePast66">他从前是个鞋匠。做了一辈子鞋，也想穿着自己的鞋去闯荡一回。</String>
+  <String Key="PiratePast67">他从前是个酒馆老板。听够了海盗冒险的故事，索性关了店门，跟着你出来亲历一遭。</String>
+  <String Key="PiratePast68">他从前是个蜡烛匠，一生围着灯芯转。看那蜡越烧越少，才想起自己的日子也一样，便决心换个活法。</String>
+  <String Key="PiratePast69">他从前开杂货铺，一船船替商人装货，眼看商船每星期都要挨抢。他的座右铭是，打不过，就入伙。</String>
+  <String Key="PiratePast70">他从前给过往的船只供应粮食补给，直到有一天，他自己也入了你的海盗团。</String>
+  <String Key="PiratePast71">他从前在总督的税务所当账房，往自己口袋里划钱时，被逮了个正着。</String>
+  <String Key="PiratePast72">他从前是个农夫，耕田放牧为生，直到贪腐的总督强行赶走了他。</String>
+  <String Key="PiratePast73">他从前是个品酒师。麦酒好不好，他一闻、一抿，凭口感就知道。当海盗有个妙处，总能尝到新口味。</String>
+  <String Key="PiratePast74">他从前靠人施舍，在街边讨饭。攒下的钱刚好够买一把武器，再进那家你遇见他的酒馆。</String>
+  <String Key="PiratePast75">他从前是个打船锚的铁匠。自己打的锚一次都没亲眼看过入水，他终于按捺不住，当起了海盗。</String>
+  <String Key="PiratePast76">他从前是个穷苦的卖艺人，在镇广场上表演，得到的赏钱是一颗颗砸过来的番茄。</String>
+  <String Key="PiratePast77">他从前是个治安官。他效命的政权法纪严苛，后来被人推翻了。</String>
+  <String Key="PiratePast78">他从前是个养蜂人。他的蜂蜜是全境一绝，可惜全让当地总督没收了。</String>
+  <String Key="PiratePast79">他从前是个爱虚张声势的房东。有一回，他把房客们惹毛过了头。</String>
+  <String Key="PiratePast80">他从前摆摊卖谷物。一家本地磨坊抢走了他的生意，逼得他关门走人。</String>
+  <String Key="PiratePast81">他从前卖奶酪。洛克福蓝纹奶酪那股冲味，他的肺终于受够了。</String>
+  <String Key="PiratePast82">他从前是个搬煤工。往岸上卸煤卸烦了，干脆留在海上当海盗。</String>
+  <String Key="PiratePast83">他从前是个磨刀匠，镇上的刀子和家什都找他开刃。</String>
+  <String Key="PiratePast84">他从前是个驯狗师，专替当地总督调教猎犬。</String>
+  <String Key="PiratePast85">他从前是个清道夫，镇上的街道全靠他打扫。</String>
+  <String Key="PiratePast86">他从前四处漂泊，晃着晃着就晃上了你的船。</String>
+  <String Key="PiratePast87">他从前是个狱卒。听说附近埋着一笔惊人的宝藏，便下海当了海盗。</String>
+  <String Key="PiratePast88">他从前挑着货物沿街叫卖。后来实在无货可卖，只得另想办法“进货”。</String>
+  <String Key="PiratePast89">他从前是个油贩，给偏远的小镇售卖灯油。</String>
+  <String Key="PiratePast90">他从前在总督的大道上收过路费，后来被一群不肯买账的人赶跑了。</String>
+  <String Key="PiratePast91">他从前是海军领航员，少数有资格领船穿过险要水域的人之一。后来他不慎带沉了一艘运宝船，饭碗也跟着沉了。</String>
+  <String Key="PiratePast92">他从前是个采石工，一辈子天天扛石头。肩上的担子实在太沉，他便撂下石头，去找自己的冒险。</String>
+  <String Key="PiratePast93">他从前是个偷牛贼。做的是小本买卖，可一遭人逮住，人头上便挂了赏金。</String>
+  <String Key="PiratePast94">他从前教书为生。一个孩子问他海盗都做些什么，他决定亲自去弄明白！</String>
+  <String Key="PiratePast95">他从前是个瓦匠，整日给人铺屋顶。如今，他把这门手艺使在了你的船上。</String>
+  <String Key="PiratePast96">他从前是个制勺匠，一双手做得出最精巧的勺子。</String>
+  <String Key="PiratePast97">他从前是个文具商，常把那些古雅的小书卖给镇上的老太太。</String>
+  <String Key="PiratePast98">他从前是个剑匠，铸剑、装柄都在行。终于有一天，他决定亲手用用自己的剑。</String>
+  <String Key="PiratePast99">他从前是个穿白制服扫大街的。上了你的船以后，手里的扫帚就换成了拖甲板的拖把。</String>
+  <String Key="MeleeWeaponNames0">海盗弯刀</String>
+  <String Key="MeleeWeaponNames1">利刃</String>
+  <String Key="MeleeWeaponNames2">小刀</String>
+  <String Key="MeleeWeaponNames3">细剑</String>
+  <String Key="MeleeWeaponNames4">短剑</String>
+  <String Key="MeleeWeaponNames5">长矛</String>
+  <String Key="MeleeWeaponNames6">铁锤</String>
+  <String Key="MeleeWeaponNames7">犬咬</String>
+  <String Key="MeleeWeaponNames8">蜘蛛撕咬</String>
+  <String Key="MeleeWeaponNames9">巨蛛撕咬</String>
+  <String Key="MeleeWeaponNames10">斧头</String>
+  <String Key="MeleeWeaponNames11">短棍</String>
+  <String Key="MeleeWeaponNames12">拳刃</String>
+  <String Key="MeleeWeaponNames13">野猪冲撞</String>
+  <String Key="MeleeWeaponNames14">蟹钳挥击</String>
+  <String Key="MeleeWeaponNames15">火把</String>
+  <String Key="MeleeWeaponNames16">钓竿</String>
+  <String Key="MeleeWeaponNames17">细刃匕首</String>
+  <String Key="MeleeWeaponNames18">长剑</String>
+  <String Key="MeleeWeaponNames19">武士刀</String>
+  <String Key="MeleeWeaponNames20">三叉戟</String>
+  <String Key="MeleeWeaponNames21">连枷</String>
+  <String Key="MeleeWeaponNames22">隼刃</String>
+  <String Key="MeleeWeaponNames23">残暴之刃</String>
+  <String Key="MeleeWeaponNames24">帝国军刀</String>
+  <String Key="MeleeWeaponNames25">帝国骑枪</String>
+  <String Key="MeleeWeaponNames26">鳍刃</String>
+  <String Key="MeleeWeaponNames27">九头蛇</String>
+  <String Key="MeleeWeaponNames28">骨刃</String>
+  <String Key="MeleeWeaponNames29">陆龟撞击</String>
+  <String Key="MeleeWeaponNames30">阿瓦隆之刃</String>
+  <String Key="MeleeWeaponNames31">大流士之刃</String>
+  <String Key="MeleeWeaponNames32">力量之刃</String>
+  <String Key="MeleeWeaponNames33">木棍</String>
+  <String Key="MeleeWeaponNames34">新月弯刀</String>
+  <String Key="MeleeWeaponNames35">星怒</String>
+  <String Key="MeleeWeaponNames36">战斗钓竿</String>
+  <String Key="MeleeWeaponNames37">双刃斧</String>
+  <String Key="MeleeWeaponNames38">剪刀</String>
+  <String Key="MeleeWeaponNames39">巨斧</String>
+  <String Key="MeleeWeaponNames40">翡翠拳刃</String>
+  <String Key="MeleeWeaponNames41">巨锤</String>
+  <String Key="MeleeWeaponNames42">红剑</String>
+  <String Key="MeleeWeaponNames43">蜂刺剑</String>
+  <String Key="MeleeWeaponNames44">双刃剑</String>
+  <String Key="MeleeWeaponNames45">卡玛鲁之刃</String>
+  <String Key="MeleeWeaponNames46">单刀</String>
+  <String Key="MeleeWeaponNames47">维京剑</String>
+  <String Key="MeleeWeaponNames48">维京战刀</String>
+  <String Key="MeleeWeaponNames49">雷神之锤</String>
+  <String Key="MeleeWeaponNames50">维京长矛</String>
+  <String Key="MeleeWeaponNames51">杖剑</String>
+  <String Key="MeleeWeaponNames52">铁锹</String>
+  <String Key="MeleeWeaponNames53">碎十字</String>
+  <String Key="MeleeWeaponNames54">涌血</String>
+  <String Key="MeleeWeaponNames55">剜骨</String>
+  <String Key="MeleeWeaponNames56">先知</String>
+  <String Key="MeleeWeaponNames57">圣殿骑士</String>
+  <String Key="MeleeWeaponNames58">长柄刀</String>
+  <String Key="MeleeWeaponNames59">摧城</String>
+  <String Key="MeleeWeaponNames60">恶魔十字</String>
+  <String Key="MeleeWeaponNames61">吸血鬼之刃</String>
+  <String Key="MeleeWeaponNames62">英雄之柄</String>
+  <String Key="MeleeWeaponNames63">精灵之怒</String>
+  <String Key="MeleeWeaponNames64">蝴蝶</String>
+  <String Key="MeleeWeaponNames65">藏锋短刀</String>
+  <String Key="MeleeWeaponNames66">鼠咬</String>
+  <String Key="MeleeWeaponNames67">鸡啄</String>
+  <String Key="MeleeWeaponNames68">普通攻击</String>
+  <String Key="MeleeWeaponNames69">大马士革刀</String>
+  <String Key="MeleeWeaponNames70">朱尔拳刃</String>
+  <String Key="MeleeWeaponNames71">贾马达拳剑</String>
+  <String Key="MeleeWeaponNames72">洛基</String>
+  <String Key="MeleeWeaponNames73">剁肉刀</String>
+  <String Key="MeleeWeaponNames74">行刑巨斧</String>
+  <String Key="MeleeWeaponNames75">盖勒德里亚</String>
+  <String Key="MeleeWeaponNames76">火棘</String>
+  <String Key="RangedWeaponNames0">燧发手枪</String>
+  <String Key="RangedWeaponNames1">飞刀</String>
+  <String Key="RangedWeaponNames2">飞镖</String>
+  <String Key="RangedWeaponNames3">石块</String>
+  <String Key="RangedWeaponNames4">投斧</String>
+  <String Key="RangedWeaponNames5">标枪</String>
+  <String Key="RangedWeaponNames6">投掷药瓶</String>
+  <String Key="RangedWeaponNames7">维罗妮卡手枪</String>
+  <String Key="RangedWeaponNames8">弓</String>
+  <String Key="RangedWeaponNames9">弩</String>
+  <String Key="RangedWeaponNames10">手里剑</String>
+  <String Key="RangedWeaponNames11">香蕉回旋镖</String>
+  <String Key="RangedWeaponNames12">袖珍手枪</String>
+  <String Key="RangedWeaponNames13">捕兽笼</String>
+  <String Key="RangedWeaponNames14">圣诞馅饼</String>
+  <String Key="PassiveItemNames0">无</String>
+  <String Key="PassiveItemNames1">不死鸟朗姆酒</String>
+  <String Key="PassiveItemNames2">近战磨刀石</String>
+  <String Key="PassiveItemNames3">小圆盾</String>
+  <String Key="PassiveItemNames4">尿布</String>
+  <String Key="PassiveItemNames5">厨刀</String>
+  <String Key="PassiveItemNames6">战斗手册</String>
+  <String Key="PassiveItemNames7">治疗药剂</String>
+  <String Key="PassiveItemNames8">应急药剂</String>
+  <String Key="PassiveItemNames9">疾行靴</String>
+  <String Key="PassiveItemNames10">眼罩</String>
+  <String Key="PassiveItemNames11">蛋白饼干</String>
+  <String Key="PassiveItemNames12">轰天雷</String>
+  <String Key="PassiveItemNames13">瓶装朗姆酒</String>
+  <String Key="PassiveItemNames14">特特拉草</String>
+  <String Key="PassiveItemNames15">烟叶</String>
+  <String Key="PassiveItemNames16">狼爪</String>
+  <String Key="PassiveItemNames17">手枪弹药</String>
+  <String Key="PassiveItemNames18">香蕉</String>
+  <String Key="PassiveItemNames19">椰子</String>
+  <String Key="PassiveItemNames20">柠檬</String>
+  <String Key="PassiveItemNames21">丝茧</String>
+  <String Key="PassiveItemNames22">蛛毒</String>
+  <String Key="PassiveItemNames23">珍珠</String>
+  <String Key="PassiveItemNames24">大珍珠</String>
+  <String Key="PassiveItemNames25">部落盾牌</String>
+  <String Key="PassiveItemNames26">救生圈</String>
+  <String Key="PassiveItemNames27">刀片背心</String>
+  <String Key="PassiveItemNames28">眼镜</String>
+  <String Key="PassiveItemNames29">金盘</String>
+  <String Key="PassiveItemNames30">弹簧胡子</String>
+  <String Key="PassiveItemNames31">黑披风</String>
+  <String Key="PassiveItemNames32">野猪肉</String>
+  <String Key="PassiveItemNames34">海盗腿肉</String>
+  <String Key="PassiveItemNames35">蟹肉</String>
+  <String Key="PassiveItemNames36">绷带</String>
+  <String Key="PassiveItemNames37">酸卷心菜</String>
+  <String Key="PassiveItemNames38">姜红胡须</String>
+  <String Key="PassiveItemNames39">念珠</String>
+  <String Key="PassiveItemNames40">棕胡须</String>
+  <String Key="PassiveItemNames41">板甲</String>
+  <String Key="PassiveItemNames42">招架入门</String>
+  <String Key="PassiveItemNames43">战斗专注</String>
+  <String Key="PassiveItemNames44">清洁</String>
+  <String Key="PassiveItemNames45">烹饪</String>
+  <String Key="PassiveItemNames46">地图感知</String>
+  <String Key="PassiveItemNames47">识图</String>
+  <String Key="PassiveItemNames48">四连击</String>
+  <String Key="PassiveItemNames49">钓鱼</String>
+  <String Key="PassiveItemNames50">大副</String>
+  <String Key="PassiveItemNames51">举一反三</String>
+  <String Key="PassiveItemNames52">修船</String>
+  <String Key="PassiveItemNames53">治疗光环</String>
+  <String Key="PassiveItemNames54">健步如飞</String>
+  <String Key="PassiveItemNames55">火炮精通</String>
+  <String Key="PassiveItemNames56">钢铁意志</String>
+  <String Key="PassiveItemNames57">如厕指南</String>
+  <String Key="PassiveItemNames58">捕兽术</String>
+  <String Key="PassiveItemNames59">游鱼身法</String>
+  <String Key="PassiveItemNames60">劫掠者的帽子</String>
+  <String Key="PassiveItemNames61">祖灵面具</String>
+  <String Key="PassiveItemNames62">骨粉</String>
+  <String Key="PassiveItemNames63">航海术</String>
+  <String Key="PassiveItemNames64">远程磨刀石</String>
+  <String Key="PassiveItemNames65">鸡蛋</String>
+  <String Key="PassiveItemNames66">金蛋</String>
+  <String Key="PassiveItemNames67">陆龟爪</String>
+  <String Key="PassiveItemNames68">陆龟蛋</String>
+  <String Key="PassiveItemNames69">陆龟壳</String>
+  <String Key="PassiveItemNames70">部落图腾</String>
+  <String Key="PassiveItemNames71">牡蛎壳</String>
+  <String Key="PassiveItemNames72">小瓶治疗药剂</String>
+  <String Key="PassiveItemNames73">羽毛</String>
+  <String Key="PassiveItemNames74">威士忌</String>
+  <String Key="PassiveItemNames75">叔叔的牙</String>
+  <String Key="PassiveItemNames76">传说之戒</String>
+  <String Key="PassiveItemNames77">传说图腾</String>
+  <String Key="PassiveItemNames78">红葡萄酒</String>
+  <String Key="PassiveItemNames79">女式内裤</String>
+  <String Key="PassiveItemNames80">蛋糕</String>
+  <String Key="PassiveItemNames81">金怀表</String>
+  <String Key="PassiveItemNames82">反击</String>
+  <String Key="PassiveItemNames83">战斗闪避</String>
+  <String Key="PassiveItemNames84">狙击</String>
+  <String Key="PassiveItemNames85">劫掠船只</String>
+  <String Key="PassiveItemNames86">宝箱生财</String>
+  <String Key="PassiveItemNames87">野猪蹄</String>
+  <String Key="PassiveItemNames88">鹰眼</String>
+  <String Key="PassiveItemNames89">红披风</String>
+  <String Key="PassiveItemNames90">小号胸罩</String>
+  <String Key="PassiveItemNames91">突袭</String>
+  <String Key="PassiveItemNames92">二十连击</String>
+  <String Key="PassiveItemNames93">疯狂连射</String>
+  <String Key="PassiveItemNames94">野猪猛击</String>
+  <String Key="PassiveItemNames95">猴尾</String>
+  <String Key="PassiveItemNames96">流浪汉的破衣</String>
+  <String Key="PassiveItemNames97">雪茄</String>
+  <String Key="PassiveItemNames98">咸鱼</String>
+  <String Key="PassiveItemNames99">婴儿油</String>
+  <String Key="PassiveItemNames100">方糖</String>
+  <String Key="PassiveItemNames101">情书</String>
+  <String Key="PassiveItemNames102">野猪心</String>
+  <String Key="PassiveItemNames103">面包</String>
+  <String Key="PassiveItemNames104">憎恨护符</String>
+  <String Key="PassiveItemNames105">白旗</String>
+  <String Key="PassiveItemNames106">猎鹰之舞</String>
+  <String Key="PassiveItemNames107">绝处逢生</String>
+  <String Key="PassiveItemNames108">暗影斗篷</String>
+  <String Key="PassiveItemNames109">爆头</String>
+  <String Key="PassiveItemNames110">部落肉块</String>
+  <String Key="PassiveItemNames111">寿司</String>
+  <String Key="PassiveItemNames112">力量护腕</String>
+  <String Key="PassiveItemNames113">契尼克钱币</String>
+  <String Key="PassiveItemNames114">契尼克轰天雷</String>
+  <String Key="PassiveItemNames115">士兵盾牌</String>
+  <String Key="PassiveItemNames116">士兵护石</String>
+  <String Key="PassiveItemNames117">士兵背心</String>
+  <String Key="PassiveItemNames118">漫画书</String>
+  <String Key="PassiveItemNames119">海军上将的绑腿</String>
+  <String Key="PassiveItemNames120">沙漏</String>
+  <String Key="PassiveItemNames121">僧侣雕像</String>
+  <String Key="PassiveItemNames122">雷神的内裤</String>
+  <String Key="PassiveItemNames123">维京秘药</String>
+  <String Key="PassiveItemNames124">黄油</String>
+  <String Key="PassiveItemNames125">钻石</String>
+  <String Key="PassiveItemNames126">蜘蛛卵</String>
+  <String Key="PassiveItemNames127">游泳</String>
+  <String Key="PassiveItemNames128">寻宝术</String>
+  <String Key="PassiveItemNames129">覆盆子</String>
+  <String Key="PassiveItemNames130">蓝莓</String>
+  <String Key="PassiveItemNames131">藏宝图</String>
+  <String Key="PassiveItemNames132">丑毛衣</String>
+  <String Key="PassiveItemDescriptions1">受到致命伤时复活，并恢复 50% 生命值。</String>
+  <String Key="PassiveItemDescriptions2">有 40% 的概率提升近战武器等级。</String>
+  <String Key="PassiveItemDescriptions3">有 20% 的概率格挡受到的伤害。</String>
+  <String Key="PassiveItemDescriptions4">甲板上再也不会多出一坨了！</String>
+  <String Key="PassiveItemDescriptions5">让厨师做出更好的饭菜。</String>
+  <String Key="PassiveItemDescriptions6">击杀敌人获得的经验增加 25%。</String>
+  <String Key="PassiveItemDescriptions7">立即恢复 20% 生命值。</String>
+  <String Key="PassiveItemDescriptions8">生命值低于 10 点时，立即恢复 20 点生命值。</String>
+  <String Key="PassiveItemDescriptions9">移动速度提高 25%。</String>
+  <String Key="PassiveItemDescriptions10">士气损失减少 40%。</String>
+  <String Key="PassiveItemDescriptions11">食用后，生命上限提高 2 点。</String>
+  <String Key="PassiveItemDescriptions12">携带者死亡时会爆炸。</String>
+  <String Key="PassiveItemDescriptions13">恢复 200 点士气。</String>
+  <String Key="PassiveItemDescriptions14">服用后，力量提高 2 点。</String>
+  <String Key="PassiveItemDescriptions15">恢复 100 点士气。</String>
+  <String Key="PassiveItemDescriptions16">获得 200 点经验。</String>
+  <String Key="PassiveItemDescriptions17">装有 4 发手枪弹。</String>
+  <String Key="PassiveItemDescriptions18">恢复 10% 生命值。</String>
+  <String Key="PassiveItemDescriptions20">治愈坏血病。</String>
+  <String Key="PassiveItemDescriptions21">质地光滑的丝料，可以出售。</String>
+  <String Key="PassiveItemDescriptions22">海盗没有其他异常状态时，使用后会中蛛毒。</String>
+  <String Key="PassiveItemDescriptions23">挺值钱！</String>
+  <String Key="PassiveItemDescriptions24">能卖个大价钱！</String>
+  <String Key="PassiveItemDescriptions25">有 30% 的概率格挡受到的伤害。盾牌可能会损坏。</String>
+  <String Key="PassiveItemDescriptions26">海盗溺水时，自动将其传回船上。救生圈随即消耗。</String>
+  <String Key="PassiveItemDescriptions27">攻击者有 50% 的概率受到 1 点伤害。</String>
+  <String Key="PassiveItemDescriptions28">命中率为 100%。</String>
+  <String Key="PassiveItemDescriptions29">可以出售。</String>
+  <String Key="PassiveItemDescriptions30">能弹开攻击者！</String>
+  <String Key="PassiveItemDescriptions31">有 20% 的概率闪避攻击。</String>
+  <String Key="PassiveItemDescriptions32">恢复 50% 饱食度。</String>
+  <String Key="PassiveItemDescriptions33">熟野猪肉，恢复 200 点饱食度和 30 点生命值。</String>
+  <String Key="PassiveItemDescriptions34">难吃的海盗腿肉。饱食度 +200，士气 -250。</String>
+  <String Key="PassiveItemDescriptions36">止血。</String>
+  <String Key="PassiveItemDescriptions37">恢复 5% 生命值。</String>
+  <String Key="PassiveItemDescriptions38">攻击时恢复 4 点士气。</String>
+  <String Key="PassiveItemDescriptions39">暴击率提高 5%。</String>
+  <String Key="PassiveItemDescriptions40">好一把威风凛凛的棕胡子！</String>
+  <String Key="PassiveItemDescriptions41">每次受伤少掉 3 点生命，移动速度降低 25%。</String>
+  <String Key="PassiveItemDescriptions42">学会招架敌人的攻击。</String>
+  <String Key="PassiveItemDescriptions43">学会专注战斗，提高暴击率。</String>
+  <String Key="PassiveItemDescriptions44">学会清洁船只。</String>
+  <String Key="PassiveItemDescriptions45">学会烹饪食物。</String>
+  <String Key="PassiveItemDescriptions46">学会察看地图上的地点。</String>
+  <String Key="PassiveItemDescriptions47">学会识读海图。</String>
+  <String Key="PassiveItemDescriptions48">快速打出 4 次暴击。</String>
+  <String Key="PassiveItemDescriptions49">学会钓鱼。</String>
+  <String Key="PassiveItemDescriptions50">船长身亡时，学过此技能的船员可以接任。</String>
+  <String Key="PassiveItemDescriptions51">航行时获得更多经验。</String>
+  <String Key="PassiveItemDescriptions52">学会修船。</String>
+  <String Key="PassiveItemDescriptions53">航行时为船员恢复生命值。</String>
+  <String Key="PassiveItemDescriptions54">学会加快脚步。</String>
+  <String Key="PassiveItemDescriptions55">学会操作火炮。</String>
+  <String Key="PassiveItemDescriptions56">学会忍受更多伤痛。</String>
+  <String Key="PassiveItemDescriptions57">学会找对地方再解手！</String>
+  <String Key="PassiveItemDescriptions58">学会捕捉野生动物。</String>
+  <String Key="PassiveItemDescriptions59">技能等级越高，敏捷提升越多。</String>
+  <String Key="PassiveItemDescriptions60">每次捡钱都能多捡到 1 枚金币。</String>
+  <String Key="PassiveItemDescriptions61">每次升级额外获得 1 点训练点。</String>
+  <String Key="PassiveItemDescriptions63">提高航速。</String>
+  <String Key="PassiveItemDescriptions64">有 40% 的概率提升远程武器等级。</String>
+  <String Key="PassiveItemDescriptions65">恢复 7% 生命值。</String>
+  <String Key="PassiveItemDescriptions67">获得 600 点经验。</String>
+  <String Key="PassiveItemDescriptions70">伤害 +1。</String>
+  <String Key="PassiveItemDescriptions73">获得 100 点经验。</String>
+  <String Key="PassiveItemDescriptions74">提升 1 级。</String>
+  <String Key="PassiveItemDescriptions75">士气上限提高 100 点。</String>
+  <String Key="PassiveItemDescriptions76">士气不再随时间下降。</String>
+  <String Key="PassiveItemDescriptions77">伤害 +5。</String>
+  <String Key="PassiveItemDescriptions78">提升 2 级。</String>
+  <String Key="PassiveItemDescriptions79">使用后获得 1 点训练点。</String>
+  <String Key="PassiveItemDescriptions80">使用后获得 2 点训练点。</String>
+  <String Key="PassiveItemDescriptions81">可以卖个好价钱，也可以使用，获得 1000 点经验。</String>
+  <String Key="PassiveItemDescriptions82">挨打时能反击敌人。</String>
+  <String Key="PassiveItemDescriptions83">可以闪避攻击。</String>
+  <String Key="PassiveItemDescriptions84">增加远程武器的射程。</String>
+  <String Key="PassiveItemDescriptions85">劫掠船只时获得更多金币。</String>
+  <String Key="PassiveItemDescriptions86">从宝箱中获得更多金币。</String>
+  <String Key="PassiveItemDescriptions87">获得 600 点经验。</String>
+  <String Key="PassiveItemDescriptions88">暴击造成的伤害提高。</String>
+  <String Key="PassiveItemDescriptions89">免疫流血。</String>
+  <String Key="PassiveItemDescriptions90">恢复全部士气。</String>
+  <String Key="PassiveItemDescriptions91">冲到敌人面前发动攻击！</String>
+  <String Key="PassiveItemDescriptions92">迅速打出 20 连击。</String>
+  <String Key="PassiveItemDescriptions93">接下来 4 次远程攻击无冷却时间。</String>
+  <String Key="PassiveItemDescriptions94">发动一次能击晕敌人的攻击。</String>
+  <String Key="PassiveItemDescriptions95">获得 1000 点经验。</String>
+  <String Key="PassiveItemDescriptions96">每次拉屎都能获得 200 点经验。</String>
+  <String Key="PassiveItemDescriptions97">终极技能冷却时间缩短 50%。</String>
+  <String Key="PassiveItemDescriptions98">恢复全部士气。</String>
+  <String Key="PassiveItemDescriptions99">下一次攻击的暴击率为 100%。</String>
+  <String Key="PassiveItemDescriptions100">恢复 15 点生命值。</String>
+  <String Key="PassiveItemDescriptions101">女海盗都被你迷住了！</String>
+  <String Key="PassiveItemDescriptions102">食用后，力量提高 3 点。</String>
+  <String Key="PassiveItemDescriptions103">恢复 5% 生命值。</String>
+  <String Key="PassiveItemDescriptions104">伤害 +10，每次命中会使士气上限降低 1 点。</String>
+  <String Key="PassiveItemDescriptions105">使用后，敏捷提高 5 点。</String>
+  <String Key="PassiveItemDescriptions106">连续攻击 4 次，每次伤害等于自身等级。</String>
+  <String Key="PassiveItemDescriptions107">立即恢复 50% 生命值。</String>
+  <String Key="PassiveItemDescriptions108">接下来 5 次受到攻击时，闪避率为 100%。</String>
+  <String Key="PassiveItemDescriptions109">下一次远程攻击造成 3 倍伤害。</String>
+  <String Key="PassiveItemDescriptions110">食用后，体质 +1，士气 -200。</String>
+  <String Key="PassiveItemDescriptions111">回满饱食度。</String>
+  <String Key="PassiveItemDescriptions112">使用后，力量提高 2 点。</String>
+  <String Key="PassiveItemDescriptions113">很值钱。</String>
+  <String Key="PassiveItemDescriptions114">和轰天雷一样会炸，就是威力小点！</String>
+  <String Key="PassiveItemDescriptions115">有 40% 的概率格挡受到的伤害。盾牌可能会损坏。</String>
+  <String Key="PassiveItemDescriptions116">受到的击退效果降低 50%。</String>
+  <String Key="PassiveItemDescriptions117">每次受到的伤害减少 2 点。</String>
+  <String Key="PassiveItemDescriptions118">使用后获得 5 点训练点。</String>
+  <String Key="PassiveItemDescriptions119">甲板上不用拉，经验照样拿！</String>
+  <String Key="PassiveItemDescriptions120">使用后提升 3 级。</String>
+  <String Key="PassiveItemDescriptions121">暴击率提高 15%。</String>
+  <String Key="PassiveItemDescriptions122">免疫炮弹爆炸。</String>
+  <String Key="PassiveItemDescriptions124">恢复 3% 生命值。</String>
+  <String Key="PassiveItemDescriptions125">很值钱！</String>
+  <String Key="PassiveItemDescriptions126">使用后孵出一只蜘蛛。</String>
+  <String Key="PassiveItemDescriptions127">让海盗学会游泳。</String>
+  <String Key="PassiveItemDescriptions128">挖宝时更容易挖到好东西。</String>
+  <String Key="PassiveItemDescriptions129">恢复 1% 生命值和 8 点饱食度。</String>
+  <String Key="PassiveItemDescriptions130">恢复 3% 生命值和 5 点饱食度。</String>
+  <String Key="PassiveItemDescriptions131">标出一处埋藏宝藏的地点。</String>
+  <String Key="PassiveItemDescriptions132">有 5% 的概率格挡受到的伤害。</String>
+  <String Key="ShipTileNames1">木块</String>
+  <String Key="ShipTileNames2">甲板木墙</String>
+  <String Key="ShipTileNames3">木墙</String>
+  <String Key="ShipTileNames4">木梯</String>
+  <String Key="ShipTileNames5">短木块</String>
+  <String Key="ShipTileNames6">船灯</String>
+  <String Key="ShipTileNames7">桅杆</String>
+  <String Key="ShipTileNames8">木桶</String>
+  <String Key="ShipTileNames9">船舵</String>
+  <String Key="ShipTileNames10">顶桅</String>
+  <String Key="ShipTileNames11">木舵轮</String>
+  <String Key="ShipTileNames12">木桌</String>
+  <String Key="ShipTileNames13">备用刀剑</String>
+  <String Key="ShipTileNames14">装饰金盘</String>
+  <String Key="ShipTileNames15">炸弹</String>
+  <String Key="ShipTileNames16">船帆</String>
+  <String Key="ShipTileNames17">艏斜桅底座</String>
+  <String Key="ShipTileNames18">艏斜桅中段</String>
+  <String Key="ShipTileNames19">肉</String>
+  <String Key="ShipTileNames20">鱼</String>
+  <String Key="ShipTileNames21">水果</String>
+  <String Key="ShipTileNames22">朗姆酒</String>
+  <String Key="ShipTileNames23">西瓜</String>
+  <String Key="ShipTileNames24">纸牌</String>
+  <String Key="ShipTileNames25">挂剑</String>
+  <String Key="ShipTileNames26">海岛画</String>
+  <String Key="ShipTileNames27">血色画</String>
+  <String Key="ShipTileNames28">水果画</String>
+  <String Key="ShipTileNames29">部落面具</String>
+  <String Key="ShipTileNames30">挂毯</String>
+  <String Key="ShipTileNames31">鼠洞</String>
+  <String Key="ShipTileNames32">船长室木墙</String>
+  <String Key="ShipTileNames33">艏斜桅末端</String>
+  <String Key="ShipTileNames34">纸墨</String>
+  <String Key="ShipTileNames35">挂图</String>
+  <String Key="ShipTileNames36">奶酪</String>
+  <String Key="ShipTileNames37">汤锅</String>
+  <String Key="ShipTileNames38">麻袋</String>
+  <String Key="ShipTileNames39">挂绳</String>
+  <String Key="ShipTileNames40">柑橘</String>
+  <String Key="ShipTileNames41">腌酸菜</String>
+  <String Key="ShipTileNames42">水手硬饼</String>
+  <String Key="ShipTileNames43">木箱</String>
+  <String Key="ShipTileNames44">宝箱</String>
+  <String Key="ShipTileNames45">铺好枕头的床</String>
+  <String Key="ShipTileNames46">基础火炮</String>
+  <String Key="ShipTileNames47">木制炮窗</String>
+  <String Key="ShipTileNames48">残骸</String>
+  <String Key="ShipTileNames49">甲板木制炮窗</String>
+  <String Key="ShipTileNames50">餐刀和杯子</String>
+  <String Key="ShipTileNames51">敌方角色放置点</String>
+  <String Key="ShipTileNames52">友方角色放置点</String>
+  <String Key="ShipTileNames53">宝箱放置点</String>
+  <String Key="ShipTileNames54">粪便</String>
+  <String Key="ShipTileNames55">镣铐</String>
+  <String Key="ShipTileNames56">蛛网</String>
+  <String Key="ShipTileNames57">钓竿</String>
+  <String Key="ShipTileNames58">首领放置点</String>
+  <String Key="ShipTileNames61">砂轮</String>
+  <String Key="ShipTileNames62">一摞书</String>
+  <String Key="ShipTileNames63">哑铃</String>
+  <String Key="ShipTileNames64">盆栽</String>
+  <String Key="ShipTileNames66">药瓶</String>
+  <String Key="ShipTileNames67">回旋炮</String>
+  <String Key="ShipTileNames68">契尼克木块</String>
+  <String Key="ShipTileNames69">契尼克木墙</String>
+  <String Key="ShipTileNames70">王朝半高木墙</String>
+  <String Key="ShipTileNames71">王朝短木块</String>
+  <String Key="ShipTileNames72">教团木块</String>
+  <String Key="ShipTileNames73">教团短木块</String>
+  <String Key="ShipTileNames74">帝国木块</String>
+  <String Key="ShipTileNames75">帝国短木块</String>
+  <String Key="ShipTileNames76">共和国木块</String>
+  <String Key="ShipTileNames77">共和国短木块</String>
+  <String Key="ShipTileNames78">教团木墙</String>
+  <String Key="ShipTileNames79">教团甲板木墙</String>
+  <String Key="ShipTileNames80">帝国木墙</String>
+  <String Key="ShipTileNames81">帝国甲板木墙</String>
+  <String Key="ShipTileNames82">共和国木墙</String>
+  <String Key="ShipTileNames83">共和国甲板木墙</String>
+  <String Key="ShipTileNames84">一碗拉面</String>
+  <String Key="ShipTileNames85">鸡窝</String>
+  <String Key="ShipTileNames86">绿色抽象画</String>
+  <String Key="ShipTileNames87">蓝色抽象画</String>
+  <String Key="ShipTileNames88">红色抽象画</String>
+  <String Key="ShipTileNames89">棕色抽象画</String>
+  <String Key="ShipTileNames90">海盗旗</String>
+  <String Key="ShipTileInfos0">造船用的基础船块，可与其他所有部件相连。</String>
+  <String Key="ShipTileInfos1">用作船上的背景墙。</String>
+  <String Key="ShipTileInfos3">供船员在各层甲板之间上下通行。</String>
+  <String Key="ShipTileInfos5">照亮昏暗的地方。</String>
+  <String Key="ShipTileInfos6">把几节桅杆依次接到顶桅上，就能挂帆。</String>
+  <String Key="ShipTileInfos7">可以存放食物或朗姆酒。</String>
+  <String Key="ShipTileInfos8">用来推动船只航行。</String>
+  <String Key="ShipTileInfos9">船帆可以挂在顶桅上。</String>
+  <String Key="ShipTileInfos10">供领航员掌舵。</String>
+  <String Key="ShipTileInfos11">船员围桌聚会、打牌、吃饭、喝酒。</String>
+  <String Key="ShipTileInfos12">供海盗在闲暇时练习剑术。</String>
+  <String Key="ShipTileInfos13">火炮弹药。</String>
+  <String Key="ShipTileInfos14">挂在顶桅上，借风行船。</String>
+  <String Key="ShipTileInfos15">装在船头。</String>
+  <String Key="ShipTileInfos16">装在船身中段。</String>
+  <String Key="ShipTileInfos17">须由厨师烹饪后才能食用。</String>
+  <String Key="ShipTileInfos19">不用烹饪，拿起来就能吃！</String>
+  <String Key="ShipTileInfos20">海盗喝上一口朗姆酒，心情就好了。</String>
+  <String Key="ShipTileInfos22">海盗闲得无聊时会凑一桌打牌。</String>
+  <String Key="ShipTileInfos23">装在艏斜桅的最前端！</String>
+  <String Key="ShipTileInfos25">得先让厨师做熟！</String>
+  <String Key="ShipTileInfos26">能治坏血病。</String>
+  <String Key="ShipTileInfos27">不用烹饪，拿起来就能吃！</String>
+  <String Key="ShipTileInfos29">海盗会在床上睡觉。</String>
+  <String Key="ShipTileInfos30">射程远，射速慢，可造成范围伤害。</String>
+  <String Key="ShipTileInfos33">海盗拉的屎，得找人清理。</String>
+  <String Key="ShipTileInfos35">用来锁住奴隶的镣铐。</String>
+  <String Key="ShipTileInfos36">蜘蛛栖身的网。</String>
+  <String Key="ShipTileInfos37">渔夫用它钓鱼。</String>
+  <String Key="ShipTileInfos38">首领出现的位置。</String>
+  <String Key="ShipTileInfos39">恢复 50% 饱食度。</String>
+  <String Key="ShipTileInfos40">恢复 50% 士气。</String>
+  <String Key="ShipTileInfos41">海盗可以在这里强化近战武器。</String>
+  <String Key="ShipTileInfos42">读书可获得训练点！</String>
+  <String Key="ShipTileInfos43">让海盗锻炼力量。</String>
+  <String Key="ShipTileInfos44">看着就赏心悦目！</String>
+  <String Key="ShipTileInfos47">射程远，射速快，范围伤害较低。</String>
+  <String Key="ShipTileInfos65">鸡住在这里。</String>
+  <String Key="ShipTileInfos66">一幅抽象画。</String>
+  <String Key="ShipTileInfos70">挂上桅杆，让敌人一见就腿软！</String>
+  <String Key="ShipTileFunnies0">一块船板而已。怎么，你还指望它讲个笑话？</String>
+  <String Key="ShipTileFunnies1">想象一下，真船要是少了这玩意儿，得有多傻！</String>
+  <String Key="ShipTileFunnies3">总比蹦上蹦下强！</String>
+  <String Key="ShipTileFunnies5">在木船上点火，只要把火罩好就准没事……对吧？</String>
+  <String Key="ShipTileFunnies6">又长……又硬……又粗……的一根木头。</String>
+  <String Key="ShipTileFunnies7">防止食物腐坏。</String>
+  <String Key="ShipTileFunnies8">以前我们就拎个海盗吊在船边，让他用嘴学放屁。</String>
+  <String Key="ShipTileFunnies9">一身臭汗的水手都爱坐在这上头。</String>
+  <String Key="ShipTileFunnies10">[FF6666]航速 +2[-]</String>
+  <String Key="ShipTileFunnies11">浪这么晃，这桌子不会满船跑吗？</String>
+  <String Key="ShipTileFunnies12">只有弱者才需要训练。</String>
+  <String Key="ShipTileFunnies13">5 枚炸弹</String>
+  <String Key="ShipTileFunnies14">[FF6666]航速 +1[-]</String>
+  <String Key="ShipTileFunnies15">有条大白鲨被这东西一戳，当场炸了。</String>
+  <String Key="ShipTileFunnies17">7 份食物</String>
+  <String Key="ShipTileFunnies18">共 2 份食物</String>
+  <String Key="ShipTileFunnies19">1 份食物</String>
+  <String Key="ShipTileFunnies20">共 2 份饮品</String>
+  <String Key="ShipTileFunnies21">2 份食物</String>
+  <String Key="ShipTileFunnies22">获得经验，并恢复少量士气。</String>
+  <String Key="ShipTileFunnies24">1 份食物</String>
+  <String Key="ShipTileFunnies25">13 份食物</String>
+  <String Key="ShipTileFunnies27">共 3 份食物</String>
+  <String Key="ShipTileFunnies28">共 4 份食物</String>
+  <String Key="ShipTileFunnies29">睡觉时，饱食度和士气都不会下降。</String>
+  <String Key="ShipTileFunnies32">咱们这条船就是个大号茅房。</String>
+  <String Key="ShipTileFunnies34">战斗中，战士会尝试抓俘虏当奴隶。</String>
+  <String Key="ShipTileFunnies35">看见白花花的蛛网，多半就有蜘蛛。</String>
+  <String Key="ShipTileFunnies36">走，钓鱼去！</String>
+  <String Key="ShipTileFunnies37">该动手了！</String>
+  <String Key="ShipTileFunnies38">滋味真不错！</String>
+  <String Key="ShipTileFunnies40">来，把刀磨快点！</String>
+  <String Key="ShipTileFunnies41">你识字吗？</String>
+  <String Key="ShipTileFunnies42">好一身蛮力！</String>
+  <String Key="ShipTileFunnies43">提振船员士气！</String>
+  <String Key="ShipTileFunnies44">提升船员士气！</String>
+  <String Key="ShipTileFunnies62">共 5 份食物</String>
+  <String Key="ShipTileFunnies63">鸡待在窝里就能获得经验！</String>
+  <String Key="Misc001">来自旧船</String>
+  <String Key="Misc002">要保存游戏吗？</String>
+  <String Key="Misc003">保存游戏</String>
+  <String Key="Misc004">暂不保存</String>
+  <String Key="Misc005">10 分钟后提醒</String>
+  <String Key="Misc006">已抵达</String>
+  <String Key="Misc007">撞上传奇海盗了！船长，怎么个打法？</String>
+  <String Key="Misc008">敌船来了！船长，怎么办？</String>
+  <String Key="Misc009">迎战！</String>
+  <String Key="Misc0010">逃跑</String>
+  <String Key="Misc0011">成功率</String>
+  <String Key="Misc0012">咱们甩掉他们了！</String>
+  <String Key="Misc0013">没逃掉！</String>
+  <String Key="Misc0014">这里就是航程终点，逃不掉了！</String>
+  <String Key="Misc0015">帮助</String>
+  <String Key="Misc0016">按 [FF4444]F1[-] 关闭</String>
+  <String Key="Misc0017">技能学习与管理</String>
+  <String Key="Misc0018">如何指挥船长和船员</String>
+  <String Key="Misc0019">如何从岛上撤退</String>
+  <String Key="Misc0021">饮食与士气</String>
+  <String Key="Misc0022">游戏目标是什么？</String>
+  <String Key="Misc0023">任务</String>
+  <String Key="Misc0024">怎样打开宝箱</String>
+  <String Key="Misc0025">新手窍门</String>
+  <String Key="Misc0026">新手先打哪些遭遇战？</String>
+  <String Key="Misc0028">如何招募船员</String>
+  <String Key="Misc0029">武器装备与强化</String>
+  <String Key="Misc0030">船只建造</String>
+  <String Key="Misc0031">海盗属性界面详解</String>
+  <String Key="Misc0032">宠物管理</String>
+  <String Key="Misc0033">按[ffffff]空格键[-]互动</String>
+  <String Key="Misc0034">还没选中任何船员小队！</String>
+  <String Key="Misc0035">[ffff77]作弊模式已开启，可使用新的快捷键。</String>
+  <String Key="Misc0036">[ffff77]作弊模式已关闭。</String>
+  <String Key="Misc0037">+获得部落经验祝福！</String>
+  <String Key="Misc0038">你干掉了悬赏目标。</String>
+  <String Key="Misc0039">+获得部落训练点祝福！</String>
+  <String Key="Misc0040">+船长和船员的士气已恢复！</String>
+  <String Key="Misc0041">船员们唱起了水手号子！</String>
+  <String Key="Misc0042">距离太远，还不能跳帮！</String>
+  <String Key="Misc0043">往那儿扔钩索可不明智！</String>
+  <String Key="Misc0044">已俘获 {0} 级的{1}</String>
+  <String Key="Misc0045">+[FFFF77]{0}[-] 金币</String>
+  <String Key="Misc0046">[ffff66]{0}[-]获得 [66ff66]{1}[-] 点击杀经验，其余船员各得 {2} 点！</String>
+  <String Key="Misc0047">[ffff66]{0}[-]和一名同伴各获得 [66ff66]{1}[-] 点击杀经验！</String>
+  <String Key="Misc0048">[ffff66]{0}[-]获得 [66ff66]{1}[-] 点击杀经验！</String>
+  <String Key="Misc0049">船员获得 [66ff66]{0}[-] 点击杀经验！</String>
+  <String Key="Misc0050">[ffff77]{0}[-]叛变了！</String>
+  <String Key="Misc0051">[ffff66]{0}[-]升到了 {1} 级！</String>
+  <String Key="Misc0052">新船长上任了！</String>
+  <String Key="Misc0053">{0}使用了[77FF77]{1}[-]</String>
+  <String Key="Misc0054">游戏已保存</String>
+  <String Key="Misc0055">[ff4444]{0}[-]／[FF7777]{1}[-]提升了！</String>
+  <String Key="Misc0056">香蕉树</String>
+  <String Key="Misc0057">骸骨</String>
+  <String Key="Misc0058">篝火</String>
+  <String Key="Misc0059">椰子树</String>
+  <String Key="Misc0061">部落钩架</String>
+  <String Key="Misc0062">部落雕像</String>
+  <String Key="Misc0063">移动并攻击</String>
+  <String Key="Misc0064">把按钮拖到目标位置！</String>
+  <String Key="Misc0065">战术指令</String>
+  <String Key="Misc0066">为该单位指定位置</String>
+  <String Key="SkillNames0">基础攻击</String>
+  <String Key="SkillInfos0">可以使用基本的近战攻击。</String>
+  <String Key="SkillTechs0">每级伤害 +1  [FFFF77]（攻击时）</String>
+  <String Key="SkillInfos1">可以招架来袭的攻击。</String>
+  <String Key="SkillTechs1">每级招架几率 +1%  [FFFF77]（招架时）</String>
+  <String Key="SkillInfos2">集中精神，专心应战！</String>
+  <String Key="SkillTechs2">每级暴击率 +1%  [FFFF77]（暴击时）</String>
+  <String Key="SkillInfos3">可以烹饪食物。</String>
+  <String Key="SkillTechs3">每级技能效果 +25%  [FFFF77]（使用技能时）</String>
+  <String Key="SkillNames5">生活常识</String>
+  <String Key="SkillInfos5">可以打扫船只。</String>
+  <String Key="SkillTechs5">每级智力 +10%  [FFFF77]（随时间生效）</String>
+  <String Key="SkillNames6">健身计划</String>
+  <String Key="SkillInfos6">练出一身肌肉。</String>
+  <String Key="SkillTechs6">每级力量 +10%  [FFFF77]（随时间生效）</String>
+  <String Key="SkillInfos7">少跑几趟茅房！</String>
+  <String Key="SkillTechs7">每级排便频率 -6% [FFFF77]（如厕时）</String>
+  <String Key="SkillInfos8">提升世界地图的识图能力。</String>
+  <String Key="SkillTechs9">每级技能效果 +25%</String>
+  <String Key="SkillInfos10">扩大世界地图上的视野！</String>
+  <String Key="SkillTechs10">每级技能效果 +25% [FFFF77]（航行时）</String>
+  <String Key="SkillInfos11">快速打出 4 次暴击。</String>
+  <String Key="SkillTechs11">[7777aa]终极技能</String>
+  <String Key="SkillNames12">冥想</String>
+  <String Key="SkillInfos12">提升生命恢复量。</String>
+  <String Key="SkillTechs12">每级生命恢复量 +1 [FFFF77]（恢复时）</String>
+  <String Key="SkillInfos13">能扛住更多伤害！</String>
+  <String Key="SkillTechs13">每级生命上限 +5 [FFFF77]（受伤时）</String>
+  <String Key="SkillInfos14">跑得更快。</String>
+  <String Key="SkillTechs14">每级移动速度 +10% [FFFF77]（移动时）</String>
+  <String Key="SkillInfos15">一击使目标眩晕 10 秒。</String>
+  <String Key="SkillInfos16">学会钓鱼！</String>
+  <String Key="SkillTechs16">每级技能效果 +25% [FFFF77]（使用技能时）</String>
+  <String Key="SkillInfos17">治疗所有人！</String>
+  <String Key="SkillInfos18">学会修船。</String>
+  <String Key="SkillInfos19">用大炮把东西轰上天。</String>
+  <String Key="SkillTechs20">每级触发几率 +5% [FFFF77]（反击时）</String>
+  <String Key="SkillNames21">投掷反击</String>
+  <String Key="SkillInfos21">受到攻击时，掷出武器反击。</String>
+  <String Key="SkillTechs21">每级触发几率 +5% [FFFF77]（投掷时）</String>
+  <String Key="SkillTechs22">每级闪避率 +2% [FFFF77]（闪避时）</String>
+  <String Key="SkillNames23">战斗药剂</String>
+  <String Key="SkillInfos23">战斗中可使用 1 瓶战斗药剂。</String>
+  <String Key="SkillTechs23">每级生命恢复量 +5 [FFFF77]（使用时）</String>
+  <String Key="SkillTechs24">暴击伤害 +10% [FFFF77]（暴击时）</String>
+  <String Key="SkillNames25">二连斩</String>
+  <String Key="SkillInfos25">可以连续攻击两次。</String>
+  <String Key="SkillTechs25">每级触发几率 +2% [FFFF77]（攻击时）</String>
+  <String Key="SkillNames26">狂怒</String>
+  <String Key="SkillInfos26">受到攻击时有几率进入狂怒状态。</String>
+  <String Key="SkillTechs26">每级伤害 +10%、击退效果 +10% [FFFF77]（受伤时）</String>
+  <String Key="SkillNames27">杀手</String>
+  <String Key="SkillInfos27">击杀敌人获得更多经验。</String>
+  <String Key="SkillTechs27">每级经验收益 +10% [FFFF77]（击杀时）</String>
+  <String Key="SkillNames28">噬魂</String>
+  <String Key="SkillInfos28">击杀下一个目标时回满生命。</String>
+  <String Key="SkillTechs28">[7777aa]终极技能（消耗 [ffffff]1[aaaaaa] 训练点）</String>
+  <String Key="SkillInfos29">快速连击 20 次，每次造成 10% 伤害。</String>
+  <String Key="SkillInfos30">接下来的 4 次远程攻击无需冷却。</String>
+  <String Key="SkillNames31">巫毒人偶</String>
+  <String Key="SkillInfos31">将所受伤害的 3 倍反弹给攻击者。</String>
+  <String Key="SkillInfos32">航行时获得更多经验。</String>
+  <String Key="SkillTechs32">每级经验收益 +1 [FFFF77]（航行时）</String>
+  <String Key="SkillNames33">快速装填</String>
+  <String Key="SkillInfos33">缩短手枪装填时间。</String>
+  <String Key="SkillTechs33">每级冷却时间 -10% [FFFF77]（射击时）</String>
+  <String Key="SkillTechs34">每级射程 +5% [FFFF77]（射击时）</String>
+  <String Key="SkillInfos35">可以捕捉动物。</String>
+  <String Key="SkillTechs35">每级成功率 +50% [FFFF77]（随时间生效）</String>
+  <String Key="SkillInfos36">提升敏捷。</String>
+  <String Key="SkillTechs36">每级敏捷 +10 [FFFF77]（随时间生效）</String>
+  <String Key="SkillNames37">商人</String>
+  <String Key="SkillInfos37">在商店能卖个好价钱！</String>
+  <String Key="SkillTechs37"> [77FFFF]卖价 +100%</String>
+  <String Key="SkillNames38">小偷</String>
+  <String Key="SkillInfos38">命中时有 50% 几率偷到 1 枚金币。</String>
+  <String Key="SkillTechs38"> [77FFFF]命中时获得 5 枚金币</String>
+  <String Key="SkillNames39">杀人狂</String>
+  <String Key="SkillInfos39">击杀敌人获得更多经验！</String>
+  <String Key="SkillTechs39"> [77FFFF]击杀经验翻倍</String>
+  <String Key="SkillNames40">武士</String>
+  <String Key="SkillInfos40">使用武士刀时伤害提高。</String>
+  <String Key="SkillTechs40"> [77FFFF]武士刀伤害 +3</String>
+  <String Key="SkillNames41">拳击手</String>
+  <String Key="SkillInfos41">一拳击倒！</String>
+  <String Key="SkillTechs41"> [77FFFF]击退效果 +30%</String>
+  <String Key="SkillInfos42">提高航速。</String>
+  <String Key="SkillTechs42">每级航速 +2% [FFFF77]（随时间生效）</String>
+  <String Key="SkillTechs43">每级金币收益 +5% [FFFF77]（劫掠时）</String>
+  <String Key="SkillTechs44">每级金币收益 +5% [FFFF77]（开宝箱时）</String>
+  <String Key="SkillInfos45">向前突进并攻击！</String>
+  <String Key="SkillNames46">猛击</String>
+  <String Key="SkillNames47">肥胖</String>
+  <String Key="SkillInfos47">一身肥膘！</String>
+  <String Key="SkillTechs47">移动速度 -30%</String>
+  <String Key="SkillNames52">老迈</String>
+  <String Key="SkillInfos52">升级时有 5% 几率死亡。</String>
+  <String Key="SkillNames53">失明</String>
+  <String Key="SkillInfos53">有 20% 几率打不中。</String>
+  <String Key="SkillTechs53">特质</String>
+  <String Key="SkillNames54">贪财</String>
+  <String Key="SkillInfos54">要求更高的薪水！</String>
+  <String Key="SkillNames55">文盲</String>
+  <String Key="SkillInfos55">这名海盗学不了技能！</String>
+  <String Key="SkillNames56">天资过人</String>
+  <String Key="SkillInfos56">每升一级多得 1 个训练点。</String>
+  <String Key="SkillNames57">造粪机器</String>
+  <String Key="SkillInfos57">排便速度提高 50%。</String>
+  <String Key="SkillNames58">愚钝</String>
+  <String Key="SkillInfos58">每升一级少得 2 个训练点。</String>
+  <String Key="SkillNames59">大胃王</String>
+  <String Key="SkillInfos59">食量增加 50%。</String>
+  <String Key="SkillNames60">滴酒不沾</String>
+  <String Key="SkillInfos60">从不喝酒。</String>
+  <String Key="SkillNames61">恶霸</String>
+  <String Key="SkillInfos61">有时会欺负表现不佳的同伴。</String>
+  <String Key="SkillNames62">体弱</String>
+  <String Key="SkillInfos62">每次额外承受 1 点伤害。</String>
+  <String Key="SkillNames63">生命 +5</String>
+  <String Key="SkillInfos63">永久提高生命上限。</String>
+  <String Key="SkillTechs63">训练点：5</String>
+  <String Key="SkillNames64">生命 +20</String>
+  <String Key="SkillTechs64">训练点：25</String>
+  <String Key="SkillNames65">生命 +50</String>
+  <String Key="SkillTechs65">训练点：60</String>
+  <String Key="SkillNames66">啄击</String>
+  <String Key="SkillInfos66">暴击率 100%。</String>
+  <String Key="SkillTechs66">训练点：100</String>
+  <String Key="SkillNames67">带我飞</String>
+  <String Key="SkillInfos67">主人移动速度 +20%。</String>
+  <String Key="SkillNames68">攻击 +2</String>
+  <String Key="SkillInfos68">永久提高攻击力。</String>
+  <String Key="SkillTechs68">训练点：6</String>
+  <String Key="SkillNames69">攻击 +3</String>
+  <String Key="SkillTechs69">训练点：30</String>
+  <String Key="SkillNames70">攻击 +5</String>
+  <String Key="SkillNames71">暴走</String>
+  <String Key="SkillInfos71">攻击速度 +100%。</String>
+  <String Key="SkillNames72">并肩作战</String>
+  <String Key="SkillInfos72">主人攻击力 +2。</String>
+  <String Key="SkillTechs72">训练点：50</String>
+  <String Key="SkillNames73">快攻</String>
+  <String Key="SkillInfos73">连击两次的几率 +10%。</String>
+  <String Key="SkillNames74">毒爆</String>
+  <String Key="SkillInfos74">死亡时爆炸！</String>
+  <String Key="SkillNames75">漫游</String>
+  <String Key="SkillInfos75">移动速度 +25%。</String>
+  <String Key="SkillNames76">狂野撕咬</String>
+  <String Key="SkillInfos76">有 20% 几率造成双倍伤害。</String>
+  <String Key="SkillNames77">生命 +100</String>
+  <String Key="SkillTechs77">训练点：130</String>
+  <String Key="SkillNames78">铁钳紧握</String>
+  <String Key="SkillInfos78">对强敌额外造成 3 点伤害。</String>
+  <String Key="SkillTechs78">训练点：20</String>
+  <String Key="SkillNames79">断头台</String>
+  <String Key="SkillInfos79">一击击倒弱小的敌人。</String>
+  <String Key="SkillNames80">处决</String>
+  <String Key="SkillInfos80">主人的暴击率达到 100%。</String>
+  <String Key="SkillNames81">可爱猫咪</String>
+  <String Key="SkillInfos81">主人的士气不会下降。</String>
+  <String Key="SkillNames82">守护</String>
+  <String Key="SkillInfos82">受到的伤害降低 50%。</String>
+  <String Key="SkillTechs82">训练点：44</String>
+  <String Key="SkillNames83">下蛋</String>
+  <String Key="SkillInfos83">时不时下个蛋。</String>
+  <String Key="SkillTechs83">训练点：12</String>
+  <String Key="SkillNames84">产蛛卵</String>
+  <String Key="SkillInfos84">时不时产下蜘蛛卵。</String>
+  <String Key="SkillNames85">香蕉雨</String>
+  <String Key="SkillInfos85">天下香蕉雨啦！</String>
+  <String Key="SkillInfos86">学会游泳！</String>
+  <String Key="SkillInfos87">挖掘时更容易挖到好东西！</String>
+  <String Key="building">出海冒险时，你会找到各式各样的船只部件，从大炮、训练桩、装饰，到墙板和梯子，应有尽有。
+想做笔正经买卖，可以到商店里挑选。要是想省几个钱，也有海盗自己的办法：
+劫掠敌船，或者顺手牵走宝藏。
+
+想给船添点东西，甚至整个拆了重搭？按空格键打开主菜单，
+再点「船只配置」。船身四周会出现一排绿色按钮，
+点这些位置就能建造。右键点击已有的部件可以拆除，左键点击可以旋转。
+画面左侧按「船体」「装饰」「食物」和「杂项」列出部件，
+也能看到每种还剩多少。
+
+记住，要动工得先靠岸。船开到海上可没法施工！</String>
+  <String Key="feed">船员得吃饱，士气也得顾好，否则他们可能叛变！要给船员备饭，先到镇上的食品店买些食物，摆在船上。先打听清楚，并非每座镇子都有食品店。
+
+	鱼、肉等食材需要懂「烹饪」的海盗做熟。西瓜和其他水果摆上船就能吃。船员会自己找吃的，等他们饿了、手头又有空，自然会去用餐。
+
+	提振士气最快的办法是发薪水。在「船员」界面顶部，可以给一名船员发，也可以给全员一起发。你还可以在这个界面给船员用朗姆酒等提振士气的物品，或是像储备食物一样在船上备酒。打胜仗、找到宝藏和击杀海盗也能稍微提振士气。
+
+	每到一座镇子，船员们还会趁靠岸的工夫去最近的酒馆吃喝一顿，好好歇口气。当然，账都记在你头上！
+	</String>
+  <String Key="cleaning">想把甲板上的屎清理干净，得先教会一名海盗「清洁」。有几座岛上开着道具店，起始岛就有一家。先在店里买下技能书，再按空格键打开菜单，点最上面的按钮进入「船员」界面，对选中的海盗使用技能书。
+
+在「船员」界面，你可以查看每名海盗的属性，用升级时得到的训练点（TP）给他们加点。记得留点余量，初次学习「清洁」之类的技能也要花训练点。比如，一名海盗有 2 个训练点，用掉一本《清洁》后还剩 1 点，你可以把它加在力量上，提高他的伤害。
+
+海盗的技能和属性决定了这支船队能干什么。照自己的玩法培养船员，也记得安排人学钓鱼、烹饪、清洁和修理，船上的活儿总得有人干！
+	</String>
+  <String Key="control">[ffff22]船长头顶始终标着一个黄色的 C[-]。
+
+[ffff22]点击鼠标左键，就能指挥船长移动和攻击[-]。
+
+屏幕底部的橙色按钮可以指挥船长与宝箱、场景物件等互动。战后也可点相应按钮劫掠或夺取敌船，
+甚至能叫宠物跳到船长肩上。
+
+[5555ff]船员可以编成不同的小队[-]，用键盘数字键选择，对应「船员」界面里的组号。默认按 3 选中全体船员。[5555ff]点击鼠标右键[-]，就能指挥选中的小队移动或攻击。如果船上正在闹叛变，或是某个海盗士气低落，他们可能不听号令。
+
+[ffff22]常用操作[-]
+
+[5555ff]鼠标左键[-]　指挥船长
+[5555ff]鼠标右键[-]　指挥选中的小队
+[5555ff]WASD 或方向键[-]　移动视角
+[5555ff]空格键[-]　打开或关闭暂停菜单
+[5555ff]F1[-]　打开教程与帮助（本窗口）
+[5555ff]C[-]　将视角移回船长身上
+[5555ff]数字键[-]　选择船员小队
+</String>
+  <String Key="pets">在《像素海盗》的世界里，许多动物都能成为你的宠物。
+
+先买一个捕兽笼，装备到远程武器栏。攻击动物时会自动投掷笼子，
+每次有 约 15% 的几率捕获目标。
+
+抓到的宠物会出现在空格键菜单的「动物」栏里。
+
+宠物也能像海盗一样升级！船长靠近宠物时，点击屏幕底部「互动」旁边的上肩按钮，
+宠物就会跳上船长的肩膀，跟着他登岛或跳上敌船。</String>
+  <String Key="stats">这里列出了海盗的身世、属性、已装备的物品和掌握的技能。
+
+在屏幕顶部可以给这名海盗发薪，也可以给全员发薪，还可以切换查看其他海盗。
+名字下方写着这名海盗的简介和过往经历。
+
+左侧列有训练点（TP）、当前等级、经验值（攒满即可升级）和生命值，
+还显示饱食度（降到 0 会饿死）和士气（降到 0 会叛变）。
+
+力量（STR）：投入训练点提升力量，可以提高伤害。
+体质（VIT）：提高生命恢复速度。
+智力（INT）：每次获得经验时，都能额外得到一些经验。
+灵巧（DEX）：提高远程伤害和命中率。
+敏捷（AGI）：提高闪避敌人攻击的几率。
+幸运（LUCK）：提高打出暴击的几率。
+
+「被动装备」栏可以用来穿戴持续影响属性的装备，
+例如护甲和帽子，也可以直接使用药水、绷带、肉块、朗姆酒等消耗品。
+学技能也在这个栏位操作，详见有关学习清洁技能的教程。
+简单来说，先买一本技能书，再对海盗使用即可。
+学习前记得留足所需的训练点。
+
+近战武器和远程武器各有专用栏位。将鼠标移到武器上，可查看伤害、攻速、击退效果、
+射程和品阶。品阶就是武器的等级，详见武器强化教程。
+
+技能栏：每名海盗起初都会 0 级「基础攻击」，
+其余空位留给日后学会的新技能。
+
+小队：在这里给海盗指定组号，方便用数字键选择。同船的海盗各有分工时，这项设置尤其方便。
+通常按 3 就能选中全体船员，再点鼠标右键指挥他们移动。
+
+钩索：可禁止这名海盗使用钩索离船。
+
+大炮：决定这名海盗是否自动操作大炮。
+
+撤退：决定这名海盗是否在生命值过低时撤回船上。
+
+</String>
+  <String Key="tips">[ffff55]上哪儿找我想去的商店？[-]
+
+在世界地图上把鼠标移到镇子上，就能看到当地有酒馆、技能店、武器店等哪些店铺。
+你得先亲自去过那里，才能在地图上查看店铺。
+
+[ffff55]新手先打哪些遭遇战？[-]
+
+建议先挑 1 级的船只遭遇战练手，岛上的仗通常更难打。
+先劫掠几艘船，让船员升上几级，摸清战斗门道，再考虑登岛。
+
+[ffff55]在哪儿看刚拿到的物品和武器？[-]
+
+留意画面右下角，刚入手的战利品会实时出现在那里。
+
+
+[ffff55]刚起步有什么窍门？[-]
+
+先去当地酒馆招一名船员，再找艘船练手。打完记得选「劫掠」，收走金币和船只部件。
+部件可以卖给船材店。有了这笔钱，就能回起始镇买本《清洁》技能书。
+
+把书给船长用，他就能打扫甲板上的屎，让大家心情好点。船员头顶的小脸要是变红了，
+记得发薪水，把士气拉回来！
+
+船上的物资里常备几块西瓜。免得好不容易抢到一艘好船，
+低头一翻，才想起连一口吃的都没给新船留。
+
+
+训练点该花就花，但最好随手留一两点，遇上好技能书才用得上。
+学技能也得花训练点，比如大战在即，恰好弄到一本《招架》，
+手里留了点数，就能赶在开打前学会！
+
+石头，石头，还是石头！捡到就装上。前期没有趁手的远程武器，石头就很好使，而且扔不完。
+先砸敌人几下，再冲上去收拾他！
+
+别小看捕兽笼！它很难抓中，可一旦得手，船上就多了个自带技能的新伙伴。
+一只好宠物，真能改写战局！
+
+打完仗记得翻翻战利品。打得热闹时，也许早就捡到了稀有的被动装备或一把好武器，
+连自己都没察觉。用不着的东西可以卖掉换钱！
+</String>
+  <String Key="travel">按[ffff55]空格键[-]打开主菜单，再[ffff55]点击「世界地图」[-]。
+
+[ffff55]选好目的地[-]，地图就会标出航线。[ffff55]点击左上角的按钮即可起航[-]。
+航行时，右上角的百分比表示已经走完了多少航程。
+达到 100% 就是到港了。
+
+海上什么事都可能发生，当心点！
+</String>
+  <String Key="weapons">近战和远程武器都能强化。找一块合适的磨刀石：近战武器用近战磨刀石，远程武器用远程磨刀石。
+每用一块都有一定几率让武器升一级，提升它的属性。
+同一件武器强化成功的次数越多，下一次的成功率就越低。
+
+[ffff55]如何使用远程武器[-]
+
+游戏里的武器分近战和远程两类，远程武器要装在对应的栏位里。
+打开「船员」界面，选中一名海盗，点击「远程武器」栏并装备物品。
+敌人还没进入近战距离，他就会自动使用远程武器。前期可以给他装上石头，
+既能在拿到更好的武器前打出不俗的伤害，又怎么扔都扔不完。</String>
+  <String Key="encounters">新手先打哪些遭遇战？
+
+建议先挑 1 级的船只遭遇战练手，岛上的仗通常更难打。
+</String>
+  <String Key="escape">如何从岛上撤退
+
+岛上打仗有个好处：随时都能撤。要是局势不妙，先把所有人召回船上，
+再打开世界地图，另选目的地。点一下「起航」，就能扬帆走人！
+要是宝藏离岸边不远，不妨先派一支小队上岛探路，
+一有麻烦，撒腿就撤！
+</String>
+  <String Key="fishing">钓鱼
+
+海盗可以学习钓鱼。除了学会这门技能，他还得有一根鱼竿。
+只有少数武器店卖鱼竿，碰见可不容易！
+</String>
+  <String Key="hiring">如何购物和招募船员
+
+带船长走到商店或酒馆中央，再按空格键就能进去。站对位置时，屏幕上会亮起一个闪烁的大按钮，提示你「按空格键互动」。</String>
+  <String Key="objective">游戏目标是什么？
+
+当上这片海域最令人闻风丧胆的海盗！劫掠敌船，刀口讨活，抢夺财宝，招揽大批船员，
+最终打败游荡在这一带的四位传奇海盗领主。</String>
+  <String Key="obtained">在哪儿看刚拿到的物品和武器？
+
+留意画面右下角，刚入手的战利品会实时出现在那里。
+</String>
+  <String Key="quest">任务
+
+有些镇上张贴着悬赏告示，或是有人专门发布悬赏，请你除掉一个恶名昭彰的家伙。
+记清目标是谁、在哪座岛上。找到他并完成悬赏，就能领到赏金和经验。
+接活儿前掂量一下，这些任务得靠训练有素的船员才应付得来！
+</String>
+  <String Key="treasure">怎样打开宝箱
+
+旅途中你会遇见不少宝箱。要打开它们，点屏幕底部那个橙色的「互动」按钮。
+图标有点像个感叹号，就在「夺船」和「劫掠」按钮旁边。
+</String>
+  <String Key="MainMenuCredits">
+	游戏制作　[FFFF77]Vitali Kirpu[-]
+	音乐制作　[77FFFF]Kole Audio Solutions[-]
+</String>
+  <String Key="EndCredits">滋味如何，船长？从这里到托尔图加，再找不出比你更横的海盗了。四位传奇船长都跟你交过手，活着讲这段故事的却是你。嘿，这滋味一定不错。
+
+如今，走进哪家酒馆，都有人唱着你的歌。每座港口的水手都明白，要么跟你上船，要么让你一脚踩进泥里。至于你的宝库？金币和珍宝早就堆得关不上门了。
+
+可这片海上的人都向你低了头，这高处想必也有些冷清。接下来呢？继续劫掠，直到最后一艘船也没了油水？造一艘前所未见的大船？还是去座无人岛，找两棵树挂上吊床，开一瓶最好的朗姆酒，就此收手？往后的航向，由你来定了，船长……
+
+</String>
+</StringFile>
